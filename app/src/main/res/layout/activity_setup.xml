@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <com.sharker.view.TitleBar
+        android:id="@+id/top_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:navigationIcon="@mipmap/ic_back_grey"
+        app:title="@string/setup" />
+
+    <TextView
+        android:id="@+id/person_info"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/ripple_white"
+        android:gravity="center_vertical"
+        android:paddingHorizontal="14dp"
+        android:text="@string/person_info"
+        android:textColor="@color/mine_shaft"
+        android:textSize="13sp"
+        app:drawableEndCompat="@mipmap/icon_right_arrow_gray" />
+
+    <TextView
+        android:id="@+id/account_set"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginTop="1dp"
+        android:background="@drawable/ripple_white"
+        android:gravity="center_vertical"
+        android:paddingHorizontal="14dp"
+        android:text="@string/account_set"
+        android:textColor="@color/mine_shaft"
+        android:textSize="13sp"
+        app:drawableEndCompat="@mipmap/icon_right_arrow_gray" />
+
+    <TextView
+        android:id="@+id/welcome_score"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginTop="1dp"
+        android:background="@drawable/ripple_white"
+        android:gravity="center_vertical"
+        android:paddingStart="14dp"
+        android:paddingEnd="14dp"
+        android:text="@string/score"
+        android:textColor="@color/mine_shaft"
+        android:textSize="13sp"
+        app:drawableEndCompat="@mipmap/icon_right_arrow_gray" />
+
+    <FrameLayout
+        android:id="@+id/ll_clear"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginTop="1dp"
+        android:background="@drawable/ripple_white"
+        android:paddingStart="14dp"
+        android:paddingEnd="14dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical"
+            android:text="@string/clear_cache"
+            android:textColor="@color/mine_shaft"
+            android:textSize="13sp" />
+
+        <TextView
+            android:id="@+id/clear_cache"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:drawablePadding="10dp"
+            android:layout_gravity="end|center_vertical"
+            android:textColor="#666666"
+            android:textSize="12sp"
+            app:drawableEndCompat="@mipmap/icon_right_arrow_gray" />
+
+    </FrameLayout>
+
+    <com.sharker.view.MySwitch
+        android:id="@+id/cb"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginTop="1dp"
+        android:background="@android:color/white"
+        android:gravity="center_vertical"
+        android:paddingHorizontal="14dp"
+        android:switchMinWidth="45dp"
+        android:text="推送消息"
+        android:textColor="@color/mine_shaft"
+        android:textSize="13sp"
+        android:thumb="@drawable/bg_switch_thumb"
+        android:track="@drawable/selector_switch_track" />
+
+    <TextView
+        android:id="@+id/about_us"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginTop="1dp"
+        android:background="@drawable/ripple_white"
+        android:gravity="center_vertical"
+        android:paddingStart="14dp"
+        android:paddingEnd="14dp"
+        android:text="@string/about_us"
+        android:textColor="@color/mine_shaft"
+        android:textSize="13sp"
+        app:drawableEndCompat="@mipmap/icon_right_arrow_gray" />
+
+    <Button
+        android:id="@+id/bn_exit"
+        style="?android:attr/borderlessButtonStyle"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:layout_marginHorizontal="40dp"
+        android:layout_marginTop="60dp"
+        android:background="@drawable/bg_ff654f_20"
+        android:text="@string/exit_login"
+        android:textColor="@color/white"
+        android:textSize="15sp" />
+
+</LinearLayout>

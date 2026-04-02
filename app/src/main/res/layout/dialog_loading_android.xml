@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_gravity="center"
+        android:layout_width="@dimen/public_dimen90dp"
+        android:layout_height="wrap_content"
+        android:minHeight="@dimen/public_dimen90dp"
+        android:background="@drawable/dialog_loading_bg"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:paddingLeft="@dimen/public_dimen15dp"
+        android:paddingTop="@dimen/public_dimen10dp"
+        android:paddingRight="@dimen/public_dimen15dp"
+        android:paddingBottom="@dimen/public_dimen10dp">
+
+        <ProgressBar
+            android:id="@+id/pb_android"
+            android:layout_width="@dimen/public_dimen40dp"
+            android:layout_height="@dimen/public_dimen40dp"
+            android:layout_gravity="center"
+            android:indeterminateDuration="500"
+            android:indeterminateTintMode="src_atop"
+            android:indeterminateDrawable="@drawable/dialog_loading_android"/>
+
+        <TextView
+            android:id="@+id/tv_text"
+            android:visibility="gone"
+            tools:visibility="visible"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/public_dimen10dp"
+            tools:text="加载中..."
+            android:textColor="#f0f0f0"
+            android:textSize="@dimen/public_dimen13dp"/>
+
+    </LinearLayout>
+
+</FrameLayout>

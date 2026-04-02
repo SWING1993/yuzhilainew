@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal">
+
+    <View
+        android:id="@+id/space"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:background="#AB000000"
+        android:orientation="vertical">
+
+        <Space
+            android:layout_width="0dp"
+            android:layout_height="20dp" />
+
+        <TextView
+            android:id="@+id/tv_speed"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="20dp"
+            android:text="@string/speed_select"
+            android:textColor="@color/white"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <Space
+            android:layout_width="0dp"
+            android:layout_height="15dp" />
+
+        <com.sharker.widget.ComplexRadioGroup
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_horizontal"
+                android:orientation="horizontal">
+
+                <RadioButton
+                    android:id="@+id/speed1"
+                    android:layout_width="80dp"
+                    android:layout_height="25dp"
+                    android:background="@drawable/selector_ff654f_white_5"
+                    android:button="@null"
+                    android:gravity="center"
+                    android:text="@string/speed_half"
+                    android:textColor="@color/selector_white_ff654f"
+                    android:textSize="12sp" />
+
+                <Space
+                    android:layout_width="20dp"
+                    android:layout_height="0dp" />
+
+                <RadioButton
+                    android:id="@+id/speed2"
+                    android:layout_width="80dp"
+                    android:layout_height="25dp"
+                    android:background="@drawable/selector_ff654f_white_5"
+                    android:button="@null"
+                    android:gravity="center"
+                    android:text="@string/speed_normal"
+                    android:textColor="@color/selector_white_ff654f"
+                    android:textSize="12sp" />
+
+                <Space
+                    android:layout_width="20dp"
+                    android:layout_height="0dp" />
+
+                <RadioButton
+                    android:id="@+id/speed3"
+                    android:layout_width="80dp"
+                    android:layout_height="25dp"
+                    android:background="@drawable/selector_ff654f_white_5"
+                    android:button="@null"
+                    android:gravity="center"
+                    android:text="@string/speed_optf"
+                    android:textColor="@color/selector_white_ff654f"
+                    android:textSize="12sp" />
+
+            </LinearLayout>
+
+            <Space
+                android:layout_width="0dp"
+                android:layout_height="10dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_horizontal"
+                android:orientation="horizontal">
+
+                <RadioButton
+                    android:id="@+id/speed4"
+                    android:layout_width="80dp"
+                    android:layout_height="25dp"
+                    android:background="@drawable/selector_ff654f_white_5"
+                    android:button="@null"
+                    android:gravity="center"
+                    android:text="@string/speed_opt"
+                    android:textColor="@color/selector_white_ff654f"
+                    android:textSize="12sp" />
+
+                <Space
+                    android:layout_width="20dp"
+                    android:layout_height="0dp" />
+
+                <RadioButton
+                    android:id="@+id/speed5"
+                    android:layout_width="80dp"
+                    android:layout_height="25dp"
+                    android:background="@drawable/selector_ff654f_white_5"
+                    android:button="@null"
+                    android:gravity="center"
+                    android:text="@string/speed_twice"
+                    android:textColor="@color/selector_white_ff654f"
+                    android:textSize="12sp" />
+
+                <Space
+                    android:layout_width="100dp"
+                    android:layout_height="0dp" />
+
+            </LinearLayout>
+
+            <Space
+                android:layout_width="0dp"
+                android:layout_height="15dp" />
+
+        </com.sharker.widget.ComplexRadioGroup>
+
+        <Space
+            android:layout_width="0dp"
+            android:layout_height="15dp" />
+
+        <TextView
+            android:id="@+id/tv_timer"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="20dp"
+            android:text="@string/timer_select"
+            android:textColor="@color/white"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <Space
+            android:layout_width="0dp"
+            android:layout_height="15dp" />
+
+        <com.sharker.widget.ComplexRadioGroup
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_horizontal"
+                android:orientation="horizontal">
+
+                <RadioButton
+                    android:id="@+id/time1"
+                    android:layout_width="80dp"
+                    android:layout_height="25dp"
+                    android:background="@drawable/selector_ff654f_white_5"
+                    android:button="@null"
+                    android:gravity="center"
+                    android:text="@string/not_open"
+                    android:textColor="@color/selector_white_ff654f"
+                    android:textSize="12sp" />
+
+                <Space
+                    android:layout_width="20dp"
+                    android:layout_height="0dp" />
+
+                <RadioButton
+                    android:id="@+id/time2"
+                    android:layout_width="80dp"
+                    android:layout_height="25dp"
+                    android:background="@drawable/selector_ff654f_white_5"
+                    android:button="@null"
+                    android:gravity="center"
+                    android:text="@string/play_complete_current"
+                    android:textColor="@color/selector_white_ff654f"
+                    android:textSize="12sp" />
+
+                <Space
+                    android:layout_width="20dp"
+                    android:layout_height="0dp" />
+
+                <RadioButton
+                    android:id="@+id/time3"
+                    android:layout_width="80dp"
+                    android:layout_height="25dp"
+                    android:background="@drawable/selector_ff654f_white_5"
+                    android:button="@null"
+                    android:gravity="center"
+                    android:text="@string/_30_min"
+                    android:textColor="@color/selector_white_ff654f"
+                    android:textSize="12sp" />
+
+            </LinearLayout>
+
+            <Space
+                android:layout_width="0dp"
+                android:layout_height="15dp" />
+
+            <RadioButton
+                android:id="@+id/time4"
+                android:layout_width="80dp"
+                android:layout_height="25dp"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginEnd="100dp"
+                android:background="@drawable/selector_ff654f_white_5"
+                android:button="@null"
+                android:gravity="center"
+                android:text="@string/_60_min"
+                android:textColor="@color/selector_white_ff654f"
+                android:textSize="12sp" />
+
+        </com.sharker.widget.ComplexRadioGroup>
+
+    </LinearLayout>
+
+</LinearLayout>

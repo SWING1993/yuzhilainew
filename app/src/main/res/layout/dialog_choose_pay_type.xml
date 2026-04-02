@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:showDividers="middle"
+    android:divider="@drawable/bg_linearlayout_divider">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_white_radius_8_8"
+        android:paddingStart="14dp"
+        android:paddingTop="15dp"
+        android:paddingEnd="14dp"
+        android:paddingBottom="10dp"
+        android:text="选择支付方式：" />
+
+    <TextView
+        android:id="@+id/wx"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_gravity="center_vertical"
+        android:background="@drawable/ripple_white"
+        android:drawableStart="@mipmap/icon_wx"
+        android:drawablePadding="10dp"
+        android:gravity="center_vertical"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:text="@string/wx"
+        android:textColor="@color/mine_shaft"
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@+id/alipay"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_gravity="center_vertical"
+        android:background="@drawable/ripple_white"
+        android:drawableStart="@mipmap/icon_alipay"
+        android:drawablePadding="10dp"
+        android:gravity="center_vertical"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:text="@string/alipay"
+        android:textColor="@color/mine_shaft"
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@+id/cancel"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:layout_gravity="center_vertical"
+        android:background="@drawable/ripple_white"
+        android:gravity="center"
+        android:text="@string/cancel"
+        android:textColor="@color/mine_shaft"
+        android:textSize="16sp" />
+
+</LinearLayout>

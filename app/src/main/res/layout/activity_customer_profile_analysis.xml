@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".ui.user.activity.CustomerProfileAnalysisActivity">
+
+    <com.sharker.view.TitleBar
+        android:id="@+id/title_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:navigationIcon="@mipmap/ic_back_grey"
+        app:title="分析顾客档案" />
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <com.common.view.CardConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="15dp"
+                android:layout_marginTop="20dp"
+                android:background="@color/white"
+                android:padding="15dp"
+                app:card_radius="8dp"
+                app:card_shadowAlpha="0.3"
+                app:card_shadowElevation="10dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="有效会员数和休眠客户统计"
+                    android:textColor="#333333"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:id="@+id/tv_dormant_desc"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:drawablePadding="8dp"
+                    android:text="6个月以上未到店"
+                    android:textColor="#333333"
+                    android:textSize="12sp"
+                    app:drawableStartCompat="@drawable/bg_item3_pie"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent" />
+
+                <TextView
+                    android:id="@+id/tv_dormant_desc2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="15dp"
+                    android:drawablePadding="8dp"
+                    android:text="3-6个月未到店"
+                    android:textColor="#333333"
+                    android:textSize="12sp"
+                    app:drawableStartCompat="@drawable/bg_item2_pie"
+                    app:layout_constraintBottom_toTopOf="@id/tv_dormant_desc"
+                    app:layout_constraintStart_toStartOf="@id/tv_dormant_desc" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="15dp"
+                    android:drawablePadding="8dp"
+                    android:text="有效会员数"
+                    android:textColor="#333333"
+                    android:textSize="12sp"
+                    app:drawableStartCompat="@drawable/bg_item1_pie"
+                    app:layout_constraintBottom_toTopOf="@id/tv_dormant_desc2"
+                    app:layout_constraintStart_toStartOf="@id/tv_dormant_desc" />
+
+                <com.sharker.view.PieChartView
+                    android:id="@+id/pie1"
+                    android:layout_width="0dp"
+                    android:layout_height="160dp"
+                    android:layout_marginTop="35dp"
+                    android:layout_marginEnd="10dp"
+                    app:layout_constraintEnd_toStartOf="@id/tv_dormant_desc"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+            </com.common.view.CardConstraintLayout>
+
+            <com.common.view.CardLinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="15dp"
+                android:layout_marginTop="10dp"
+                android:background="@color/white"
+                android:orientation="vertical"
+                android:padding="15dp"
+                app:card_radius="8dp"
+                app:card_shadowAlpha="0.3"
+                app:card_shadowElevation="10dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="顾客年龄段统计"
+                    android:textColor="#333333"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+                <com.sharker.view.ColumnarChartView
+                    android:id="@+id/pie2"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="15dp"
+                    app:columnarColor="#536FC5"
+                    app:orientation="horizontal"
+                    app:textSize="9sp" />
+
+            </com.common.view.CardLinearLayout>
+
+            <com.common.view.CardLinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="15dp"
+                android:layout_marginTop="10dp"
+                android:background="@color/white"
+                android:orientation="vertical"
+                android:padding="15dp"
+                app:card_radius="8dp"
+                app:card_shadowAlpha="0.3"
+                app:card_shadowElevation="10dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="留存时间统计"
+                    android:textColor="#333333"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+                <com.sharker.view.ColumnarChartView
+                    android:id="@+id/pie3"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="15dp"
+                    app:columnarColor="#536FC5"
+                    app:orientation="horizontal" />
+
+            </com.common.view.CardLinearLayout>
+
+            <com.common.view.CardLinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="15dp"
+                android:layout_marginTop="10dp"
+                android:background="@color/white"
+                android:orientation="vertical"
+                android:padding="15dp"
+                app:card_radius="8dp"
+                app:card_shadowAlpha="0.3"
+                app:card_shadowElevation="10dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="项目TOP7"
+                    android:textColor="#333333"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+                <com.sharker.view.ColumnarChartView
+                    android:id="@+id/pie4"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="15dp"
+                    app:columnarColor="#F0554C"
+                    app:itemWidth="16dp"
+                    app:itemSpace="10dp"
+                    app:orientation="vertical" />
+
+            </com.common.view.CardLinearLayout>
+
+            <com.common.view.CardLinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="15dp"
+                android:layout_marginTop="10dp"
+                android:background="@color/white"
+                android:orientation="vertical"
+                android:padding="15dp"
+                app:card_radius="8dp"
+                app:card_shadowAlpha="0.3"
+                app:card_shadowElevation="10dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="卡内余额统计"
+                    android:textColor="#333333"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+                <com.sharker.view.ColumnarChartView
+                    android:id="@+id/pie5"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="15dp"
+                    app:columnarColor="#536FC5"
+                    app:orientation="horizontal" />
+
+            </com.common.view.CardLinearLayout>
+
+            <com.common.view.CardLinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="15dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="40dp"
+                android:background="@color/white"
+                android:orientation="vertical"
+                android:padding="15dp"
+                app:card_radius="8dp"
+                app:card_shadowAlpha="0.3"
+                app:card_shadowElevation="10dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="年度消费数据统计"
+                    android:textColor="#333333"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+                <com.sharker.view.ColumnarChartView
+                    android:id="@+id/pie6"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="15dp"
+                    app:columnarColor="#536FC5"
+                    app:orientation="horizontal" />
+
+            </com.common.view.CardLinearLayout>
+
+        </LinearLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+</LinearLayout>

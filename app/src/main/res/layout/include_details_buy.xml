@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+    <LinearLayout
+        android:id="@+id/ll_book_details_buy"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:visibility="gone"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@+id/tv_book_details_tips"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/public_dimen40dp"
+            android:background="@drawable/bg_gradient_fde7bd"
+            android:gravity="center"
+            android:textColor="#ff333333"
+            android:textSize="14sp"
+            android:text="免费试看中，购买后即可享完整版" />
+
+        <TextView
+            android:id="@+id/tv_book_details_buy"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/public_dimen49dp"
+            android:background="#F66C5E"
+            android:gravity="center"
+            android:textColor="#ffffff"
+            android:textSize="@dimen/public_dimen15dp"
+            tools:text="立即购买（价格保留两位）" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

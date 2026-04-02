@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ui.user.activity.StoreHealthActivity">
+
+    <com.sharker.widget.TopBar
+        android:id="@+id/top_bar"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <View
+        android:layout_width="0dp"
+        android:layout_height="60dp"
+        android:background="@color/white"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/top_bar" />
+
+    <TextView
+        android:id="@+id/tv_standard"
+        android:layout_width="80dp"
+        android:layout_height="30dp"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="15dp"
+        android:background="@drawable/bg_fafafe_2_border_e3e4e6"
+        android:gravity="center"
+        android:paddingHorizontal="10dp"
+        android:textColor="#333333"
+        android:textSize="13sp"
+        app:drawableEndCompat="@mipmap/icon_drop_down"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/top_bar" />
+
+    <TextView
+        android:id="@+id/tv_time"
+        android:layout_width="100dp"
+        android:layout_height="30dp"
+        android:layout_marginStart="10dp"
+        android:background="@drawable/bg_fafafe_2_border_e3e4e6"
+        android:gravity="center"
+        android:paddingHorizontal="10dp"
+        android:textColor="#333333"
+        android:textSize="@dimen/sp_14"
+        app:drawableEndCompat="@mipmap/icon_drop_down"
+        app:layout_constraintStart_toEndOf="@id/tv_standard"
+        app:layout_constraintTop_toTopOf="@id/tv_standard" />
+
+    <View
+        android:id="@+id/v_bg"
+        android:layout_width="0dp"
+        android:layout_height="34dp"
+        android:layout_marginTop="15dp"
+        android:background="#f1f1f1"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tv_standard" />
+
+    <TextView
+        android:id="@+id/tv_health_standard"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="120dp"
+        android:background="#f1f1f1"
+        android:gravity="center_horizontal"
+        android:text="健康标准"
+        android:textColor="#333333"
+        android:textSize="13sp"
+        app:layout_constraintBottom_toBottomOf="@id/v_bg"
+        app:layout_constraintEnd_toStartOf="@id/tv_actual_complete"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/v_bg" />
+
+    <TextView
+        android:id="@+id/tv_actual_complete"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:text="实际完成"
+        android:textColor="#333333"
+        android:textSize="13sp"
+        app:layout_constraintBottom_toBottomOf="@id/v_bg"
+        app:layout_constraintEnd_toStartOf="@id/tv_to_standard"
+        app:layout_constraintStart_toEndOf="@id/tv_health_standard"
+        app:layout_constraintTop_toTopOf="@id/v_bg" />
+
+    <TextView
+        android:id="@+id/tv_to_standard"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:text="是否达标"
+        android:textColor="#333333"
+        android:textSize="13sp"
+        app:layout_constraintBottom_toBottomOf="@id/v_bg"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/tv_actual_complete"
+        app:layout_constraintTop_toTopOf="@id/v_bg" />
+
+    <View
+        android:layout_width="1px"
+        android:layout_height="0dp"
+        android:background="#c0bfbf"
+        app:layout_constraintBottom_toBottomOf="@id/v_bg"
+        app:layout_constraintStart_toStartOf="@id/tv_health_standard"
+        app:layout_constraintTop_toTopOf="@id/v_bg" />
+
+    <View
+        android:layout_width="1px"
+        android:layout_height="0dp"
+        android:background="#c0bfbf"
+        app:layout_constraintBottom_toBottomOf="@id/v_bg"
+        app:layout_constraintStart_toStartOf="@id/tv_actual_complete"
+        app:layout_constraintTop_toTopOf="@id/v_bg" />
+
+    <View
+        android:layout_width="1px"
+        android:layout_height="0dp"
+        android:background="#c0bfbf"
+        app:layout_constraintBottom_toBottomOf="@id/v_bg"
+        app:layout_constraintStart_toStartOf="@id/tv_to_standard"
+        app:layout_constraintTop_toTopOf="@id/v_bg" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/v_bg" />
+
+    <View
+        android:layout_width="0dp"
+        android:layout_height="5dp"
+        android:background="@mipmap/shadows_topbar"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/v_bg" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.sharker.widget.TopBar
+        android:id="@+id/top_bar"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/sure"
+        android:layout_width="0dp"
+        android:layout_height="45dp"
+        android:background="#ff654f"
+        android:gravity="center"
+        android:text="@string/sure"
+        android:textColor="@android:color/white"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+
+    <ImageView
+        android:id="@+id/iv_fail"
+        android:layout_width="10dp"
+        android:layout_height="10dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="30dp"
+        android:contentDescription="@null"
+        android:src="@drawable/bg_ff654f_circle"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/top_bar" />
+
+    <View
+        android:id="@+id/dash1"
+        android:layout_width="1dp"
+        android:layout_height="70dp"
+        android:background="#cdcdcd"
+        android:contentDescription="@null"
+        app:layout_constraintEnd_toEndOf="@id/iv_fail"
+        app:layout_constraintStart_toStartOf="@id/iv_fail"
+        app:layout_constraintTop_toBottomOf="@id/iv_fail" />
+
+    <TextView
+        android:id="@+id/tv_fail"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="15dp"
+        android:text="审核失败"
+        android:textColor="@color/main_color"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@id/iv_fail"
+        app:layout_constraintStart_toEndOf="@id/iv_fail"
+        app:layout_constraintTop_toTopOf="@id/iv_fail" />
+
+    <TextView
+        android:id="@+id/tv_fail_cause"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        android:text="你暂不满足成为经销商的条件（具体条件可在协议里了解）"
+        android:textColor="@color/color909090"
+        android:textSize="12sp"
+        app:layout_constraintStart_toStartOf="@id/tv_fail"
+        app:layout_constraintTop_toBottomOf="@id/iv_fail" />
+
+    <androidx.constraintlayout.widget.Group
+        android:id="@+id/group1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        app:constraint_referenced_ids="iv_fail,dash1,tv_fail,tv_fail_cause" />
+
+    <ImageView
+        android:id="@+id/iv_examine"
+        android:layout_width="10dp"
+        android:layout_height="10dp"
+        android:layout_marginStart="20dp"
+        android:contentDescription="@null"
+        android:src="@drawable/bg_ff654f_circle"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/dash1"
+        app:layout_goneMarginTop="30dp" />
+
+    <View
+        android:id="@+id/dash2"
+        android:layout_width="1dp"
+        android:layout_height="70dp"
+        android:background="#cdcdcd"
+        android:contentDescription="@null"
+        app:layout_constraintEnd_toEndOf="@id/iv_examine"
+        app:layout_constraintStart_toStartOf="@id/iv_examine"
+        app:layout_constraintTop_toBottomOf="@id/iv_examine" />
+
+    <TextView
+        android:id="@+id/tv_examine"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="15dp"
+        android:text="信息审核中"
+        android:textColor="@color/mine_shaft"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@id/iv_examine"
+        app:layout_constraintStart_toEndOf="@id/iv_examine"
+        app:layout_constraintTop_toTopOf="@id/iv_examine" />
+
+    <TextView
+        android:id="@+id/tv_examine_desc"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        android:text="审核一般需要1-7个工作日"
+        android:textColor="@color/color909090"
+        android:textSize="12sp"
+        app:layout_constraintStart_toStartOf="@id/tv_examine"
+        app:layout_constraintTop_toBottomOf="@id/iv_examine" />
+
+    <androidx.constraintlayout.widget.Group
+        android:id="@+id/group2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        app:constraint_referenced_ids="iv_examine,dash2,tv_examine,tv_examine_desc" />
+
+    <ImageView
+        android:id="@+id/iv_submit"
+        android:layout_width="10dp"
+        android:layout_height="10dp"
+        android:layout_marginStart="20dp"
+        android:background="@drawable/bg_ff654f_circle"
+        android:contentDescription="@null"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/dash2"
+        app:layout_goneMarginTop="30dp" />
+
+    <View
+        android:layout_width="1dp"
+        android:layout_height="45dp"
+        android:background="#cdcdcd"
+        android:contentDescription="@null"
+        app:layout_constraintEnd_toEndOf="@id/iv_submit"
+        app:layout_constraintStart_toStartOf="@id/iv_submit"
+        app:layout_constraintTop_toBottomOf="@id/iv_submit" />
+
+    <TextView
+        android:id="@+id/tv_submit"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="15dp"
+        android:text="@string/info_submit_success"
+        android:textColor="#333333"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@id/iv_submit"
+        app:layout_constraintStart_toEndOf="@id/iv_submit"
+        app:layout_constraintTop_toTopOf="@id/iv_submit" />
+
+    <TextView
+        android:id="@+id/tv_submit_time"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="20dp"
+        android:textColor="@color/color909090"
+        android:textSize="12sp"
+        app:layout_constraintBottom_toBottomOf="@id/iv_submit"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/iv_submit" />
+
+    <TextView
+        android:id="@+id/tv_submit_desc"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        android:text="@string/please_wait_examine"
+        android:textColor="@color/color909090"
+        android:textSize="12sp"
+        app:layout_constraintStart_toStartOf="@id/tv_submit"
+        app:layout_constraintTop_toBottomOf="@id/iv_submit" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

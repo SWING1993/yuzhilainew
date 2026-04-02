@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:focusable="true">
+
+    <View
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@color/white"
+        app:layout_constraintBottom_toTopOf="@id/tv_reset"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <View
+        android:layout_width="0dp"
+        android:layout_height="1px"
+        android:background="@drawable/bg_linearlayout_divider"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tv_description_time"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="13dp"
+        android:layout_marginTop="20dp"
+        android:text="时间区间"
+        android:textColor="@color/mine_shaft"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tv_start"
+        android:layout_width="0dp"
+        android:layout_height="32dp"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/bg_f5f5f5_3"
+        android:gravity="start|center_vertical"
+        android:hint="请输入开始时间"
+        android:paddingStart="9dp"
+        android:paddingEnd="9dp"
+        android:textColor="@color/mine_shaft"
+        android:textColorHint="#666666"
+        android:textSize="12sp"
+        app:layout_constraintEnd_toStartOf="@id/divider"
+        app:layout_constraintStart_toStartOf="@id/tv_description_time"
+        app:layout_constraintTop_toBottomOf="@id/tv_description_time" />
+
+    <View
+        android:id="@+id/divider"
+        android:layout_width="15dp"
+        android:layout_height="2dp"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="10dp"
+        android:background="@color/mine_shaft"
+        app:layout_constraintBottom_toBottomOf="@id/tv_start"
+        app:layout_constraintEnd_toStartOf="@id/tv_end"
+        app:layout_constraintStart_toEndOf="@id/tv_start"
+        app:layout_constraintTop_toTopOf="@id/tv_start" />
+
+    <TextView
+        android:id="@+id/tv_end"
+        android:layout_width="0dp"
+        android:layout_height="32dp"
+        android:layout_marginEnd="13dp"
+        android:background="@drawable/bg_f5f5f5_3"
+        android:gravity="start|center_vertical"
+        android:hint="请输入结束时间"
+        android:paddingStart="9dp"
+        android:paddingEnd="9dp"
+        android:textColor="@color/mine_shaft"
+        android:textColorHint="#666666"
+        android:textSize="12sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/divider"
+        app:layout_constraintTop_toTopOf="@id/tv_start" />
+
+    <TextView
+        android:id="@+id/tv_description_phone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="13dp"
+        android:layout_marginTop="20dp"
+        android:text="手机号码"
+        android:textColor="@color/mine_shaft"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tv_start" />
+
+    <EditText
+        android:id="@+id/et_phone"
+        android:layout_width="0dp"
+        android:layout_height="32dp"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/bg_f5f5f5_3"
+        android:gravity="start|center_vertical"
+        android:hint="请输入手机号码"
+        android:inputType="phone"
+        android:paddingStart="9dp"
+        android:paddingEnd="9dp"
+        android:textColor="@color/mine_shaft"
+        android:textColorHint="#666666"
+        android:textSize="12sp"
+        app:layout_constraintEnd_toEndOf="@id/tv_start"
+        app:layout_constraintStart_toStartOf="@id/tv_description_time"
+        app:layout_constraintTop_toBottomOf="@id/tv_description_phone" />
+
+    <TextView
+        android:id="@+id/tv_reset"
+        android:layout_width="0dp"
+        android:layout_height="40dp"
+        android:layout_marginTop="35dp"
+        android:background="#f5f5f5"
+        android:gravity="center"
+        android:text="清除筛选"
+        android:textColor="@color/mine_shaft"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toStartOf="@id/tv_sure"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/et_phone" />
+
+    <TextView
+        android:id="@+id/tv_sure"
+        android:layout_width="0dp"
+        android:layout_height="40dp"
+        android:background="#ff654f"
+        android:gravity="center"
+        android:text="@string/sure"
+        android:textColor="@color/white"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/tv_reset"
+        app:layout_constraintTop_toTopOf="@id/tv_reset" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

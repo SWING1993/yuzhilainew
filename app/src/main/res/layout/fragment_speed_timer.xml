@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RadioGroup xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:id="@+id/rg"
+    android:background="@drawable/bg_white_radius_8_8"
+    android:divider="@drawable/bg_linearlayout_divider"
+    android:orientation="vertical"
+    android:paddingStart="13dp"
+    android:paddingTop="10dp"
+    android:paddingEnd="13dp"
+    android:showDividers="middle">
+
+    <TextView
+        android:id="@+id/description"
+        android:layout_width="wrap_content"
+        android:layout_height="40dp"
+        android:gravity="center_vertical"
+        android:textColor="@color/mine_shaft"
+        android:textSize="15sp"
+        android:textStyle="bold" />
+
+    <RadioButton
+        android:id="@+id/rb1"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:button="@null"
+        android:drawableEnd="@drawable/selector_check"
+        android:textColor="@color/selector_333333_ff654f"
+        android:textSize="13sp" />
+
+    <RadioButton
+        android:id="@+id/rb2"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:button="@null"
+        android:drawableEnd="@drawable/selector_check"
+        android:textColor="@color/selector_333333_ff654f"
+        android:textSize="13sp" />
+
+    <RadioButton
+        android:id="@+id/rb3"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:button="@null"
+        android:drawableEnd="@drawable/selector_check"
+        android:textColor="@color/selector_333333_ff654f"
+        android:textSize="13sp" />
+
+    <RadioButton
+        android:id="@+id/rb4"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:button="@null"
+        android:drawableEnd="@drawable/selector_check"
+        android:textColor="@color/selector_333333_ff654f"
+        android:textSize="13sp" />
+
+    <RadioButton
+        android:id="@+id/rb5"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:button="@null"
+        android:drawableEnd="@drawable/selector_check"
+        android:textColor="@color/selector_333333_ff654f"
+        android:textSize="13sp" />
+
+    <TextView
+        android:id="@+id/tv_close"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:gravity="center"
+        android:text="@string/close"
+        android:textColor="#ff654f"
+        android:textSize="14sp" />
+
+</RadioGroup>

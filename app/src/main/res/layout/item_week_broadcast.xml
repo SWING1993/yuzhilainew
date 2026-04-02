@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <ImageView
+        android:id="@+id/img_item_week_broadcast"
+        android:layout_width="@dimen/public_dimen96dp"
+        android:layout_height="@dimen/public_dimen72dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:scaleType="fitXY"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:background="@color/color909090" />
+    <LinearLayout
+        android:layout_width="@dimen/public_dimen96dp"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_gradient"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintBottom_toBottomOf="@+id/img_item_week_broadcast">
+    <TextView
+        android:id="@+id/tv_item_week_time"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="right"
+        android:text="12/19"
+        android:textColor="#ffffffff"
+        android:textSize="@dimen/public_dimen12dp"
+        android:layout_marginBottom="@dimen/public_dimen2dp"
+        android:layout_marginRight="@dimen/public_dimen3dp"
+        />
+    </LinearLayout>
+    <TextView
+        android:id="@+id/tv_item_week_liveStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:background="@drawable/shape_radius3_stroke_d7d7d7"
+        android:drawableRight="@drawable/icon_home_week_play"
+        android:drawablePadding="@dimen/public_dimen4dp"
+        android:paddingLeft="@dimen/public_dimen7dp"
+        android:paddingTop="@dimen/public_dimen2dp"
+        android:paddingRight="@dimen/public_dimen7dp"
+        android:paddingBottom="@dimen/public_dimen2dp"
+        android:text="回看"
+        android:textColor="#ff333333"
+        android:textSize="@dimen/public_dimen14dp"
+        app:layout_constraintRight_toRightOf="@+id/img_item_week_broadcast"
+        app:layout_constraintLeft_toLeftOf="@+id/img_item_week_broadcast"
+        app:layout_constraintTop_toBottomOf="@+id/img_item_week_broadcast" />
+</androidx.constraintlayout.widget.ConstraintLayout>

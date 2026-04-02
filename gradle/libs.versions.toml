@@ -1,0 +1,157 @@
+#####
+# This file is duplicated to individual samples from the global scripts/libs.versions.toml
+# Do not add a dependency to an individual sample, edit the global version instead.
+#####
+[versions]
+androidGradlePlugin = "7.1.2"
+androidx-appcompat = "1.5.1"
+androidx-constraintlayout = "2.0.4"
+androidx-corektx = "1.9.0"
+androidx-navigation = "2.5.3"
+androidx-palette = "1.0.0"
+androidx-window = "1.1.0-alpha04"
+androidx-support = "1.0.0"
+androidx-paging = "3.1.1"
+androidx-fragment = "1.3.6"
+flexbox = "3.0.0"
+design = "1.7.0"
+coroutines = "1.6.4"
+kotlin = "1.7.20"
+lifecycle = "2.5.1"
+okhttp = "4.10.0"
+room = "2.4.3"
+# @keep
+minSdk = "21"
+targetSdk = "32"
+compileSdk = "33"
+
+aliyun-pay = "15.8.11@aar"
+aliyun-feedback = "3.4.2"
+aliyun-beacon = "1.0.7"
+aliyun-hotfix = "3.3.8"
+aliyun-push = "3.7.7"
+aliyun-push-xiaomi = "3.7.7"
+aliyun-push-third= "3.7.7"
+aliyun-utdid = "2.5.2"
+aliyun-utils = "1.1.6.4"
+aliyun-ut = "5.4.4"
+aliyun-player = "5.4.9.2-full"
+tengxun-wechat = "6.7.9"
+tengxun-im = "6.1.2155"
+tengxun-crash = "4.1.9"
+tengxun-mmkv = "1.2.13"
+huawei-scan = "2.6.0.301"
+umeng-common = "9.5.2"
+umeng-asms = "1.6.3"
+umeng-share = "7.2.0"
+umeng-wechat = "7.2.0"
+scwang = "2.0.5"
+retrofit = "2.9.0"
+gson = "2.9.0"
+rxandroid = "2.1.1"
+rxjava = "2.2.21"
+autodispose = "1.4.0"
+rxpermisson = "0.10.2"
+glide = "4.13.0"
+scaleimage = "3.10.0"
+dkplayer = "3.3.7"
+exo = "2.18.2"
+koin = "3.1.4"
+butterknife = "10.1.0"
+timber = "5.0.1"
+indicator = "1.7.0"
+recycleradapter = "2.9.45-androidx"
+leakcanary = "2.10"
+
+
+linkedme = "libs\\LinkedME-Android-Deep-Linking-SDK-V1.1.32.jar"
+alipay = "com.alipay.sdk:alipaysdk-android:15.8.11@aar"
+splitties_version = "3.0.0"
+banner = "2.2.2"
+
+[libraries]
+android-gradlePlugin = { module = "com.android.tools.build:gradle", version.ref = "androidGradlePlugin" }
+androidx-appcompat = { module = "androidx.appcompat:appcompat", version.ref = "androidx-appcompat" }
+#androidx-core-ktx = { module = "androidx.core:core-ktx", version.ref = "androidx-corektx" }
+#androidx-navigation-fragment = { module = "androidx.navigation:navigation-fragment-ktx", version.ref = "androidx-navigation" }
+#androidx-navigation-ui-ktx = { module = "androidx.navigation:navigation-ui-ktx", version.ref = "androidx-navigation" }
+#androidx-palette = { module = "androidx.palette:palette", version.ref = "androidx-palette" }
+androidx-room-compiler = { module = "androidx.room:room-compiler", version.ref = "room" }
+androidx-room-ktx = { module = "androidx.room:room-ktx", version.ref = "room" }
+androidx-room-runtime = { module = "androidx.room:room-runtime", version.ref = "room" }
+#androidx-window = { module = "androidx.window:window", version.ref = "androidx-window" }
+#core-jdk-desugaring = { module = "com.android.tools:desugar_jdk_libs", version.ref = "jdkDesugar" }
+kotlin-gradlePlugin = { module = "org.jetbrains.kotlin:kotlin-gradle-plugin", version.ref = "kotlin" }
+#kotlin-stdlib = { module = "org.jetbrains.kotlin:kotlin-stdlib-jdk8", version.ref = "kotlin" }
+kotlinx-lifecycle = { module = "androidx.lifecycle:lifecycle-viewmodel-ktx", version.ref = "lifecycle" }
+kotlinx-coroutines-android = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-android", version.ref = "coroutines" }
+okhttp-logging = { module = "com.squareup.okhttp3:logging-interceptor", version.ref = "okhttp" }
+okhttp3 = { module = "com.squareup.okhttp3:okhttp", version.ref = "okhttp" }
+aliyun-pay = { module = "com.alipay.sdk:alipaysdk-android", version.ref = "aliyun-pay" }
+aliyun-feedback = { module = "com.aliyun.ams:alicloud-android-feedback", version.ref = "aliyun-feedback" }
+aliyun-beacon = { module = "com.aliyun.ams:alicloud-android-beacon", version.ref = "aliyun-beacon" }
+aliyun-hotfix = { module = "com.aliyun.ams:alicloud-android-hotfix", version.ref = "aliyun-hotfix" }
+aliyun-push = { module = "com.aliyun.ams:alicloud-android-push", version.ref = "aliyun-push" }
+aliyun-utdid = { module = "com.aliyun.ams:alicloud-android-utdid", version.ref = "aliyun-utdid" }
+aliyun-utils = { module = "com.aliyun.ams:alicloud-android-utils", version.ref = "aliyun-utils" }
+aliyun-ut = { module = "com.aliyun.ams:alicloud-android-ut", version.ref = "aliyun-ut" }
+aliyun-push-xiaomi = { module = "com.aliyun.ams:alicloud-android-third-push-xiaomi", version.ref = "aliyun-push-xiaomi" }
+aliyun-push-third = { module = "com.aliyun.ams:alicloud-android-third-push", version.ref = "aliyun-push-third" }
+tengxun-wechat = { module = "com.tencent.mm.opensdk:wechat-sdk-android-without-mta", version.ref = "tengxun-wechat" }
+tengxun-im = { module = "com.tencent.imsdk:imsdk-plus", version.ref = "tengxun-im" }
+    tengxun-crash = { module = "com.tencent.bugly:crashreport", version.ref = "tengxun-crash" }
+tengxun-mmkv = { module = "com.tencent:mmkv", version.ref = "tengxun-mmkv" }
+huawei-scan = { module = "com.huawei.hms:scanplus", version.ref = "huawei-scan" }
+umeng-common = { module = "com.umeng.umsdk:common", version.ref = "umeng-common" }
+umeng-asms = { module = "com.umeng.umsdk:asms", version.ref = "umeng-asms" }
+umeng-share = { module = "com.umeng.umsdk:share-core", version.ref = "umeng-share" }
+umeng-wechat = { module = "com.umeng.umsdk:share-wx", version.ref = "umeng-wechat" }
+scwang-kernel = { module = "io.github.scwang90:refresh-layout-kernel", version.ref = "scwang" }
+scwang-header = { module = "io.github.scwang90:refresh-header-classics", version.ref = "scwang" }
+scwang-footer = { module = "io.github.scwang90:refresh-footer-classics", version.ref = "scwang" }
+retrofit = { module = "com.squareup.retrofit2:retrofit", version.ref = "retrofit" }
+retrofit-gson = { module = "com.squareup.retrofit2:converter-gson", version.ref = "retrofit" }
+retrofit-rxjava = { module = "com.squareup.retrofit2:adapter-rxjava2", version.ref = "retrofit" }
+gson = { module = "com.google.code.gson:gson", version.ref = "gson" }
+rxandroid = { module = "io.reactivex.rxjava2:rxandroid", version.ref = "rxandroid" }
+rxjava = { module = "io.reactivex.rxjava2:rxjava", version.ref = "rxjava" }
+autodispose = { module = "com.uber.autodispose:autodispose-android-archcomponents", version.ref = "autodispose" }
+rxpermisson = { module = "com.github.tbruyelle:rxpermissions", version.ref = "rxpermisson" }
+glide = { module = "com.github.bumptech.glide:glide", version.ref = "glide" }
+glide-compiler = { module = "com.github.bumptech.glide:compiler", version.ref = "glide" }
+glide-okhttp = { module = "com.github.bumptech.glide:okhttp3-integration", version.ref = "glide" }
+scaleimage = { module = "com.davemorrissey.labs:subsampling-scale-image-view", version.ref = "scaleimage" }
+dkplayer = { module = "xyz.doikki.android.dkplayer:dkplayer-java", version.ref = "dkplayer" }
+exo-ui = { module = "com.google.android.exoplayer:exoplayer-ui", version.ref = "exo" }
+exo-core = { module = "com.google.android.exoplayer:exoplayer-core", version.ref = "exo" }
+exo-dash = { module = "com.google.android.exoplayer:exoplayer-dash", version.ref = "exo" }
+exo-hls = { module = "com.google.android.exoplayer:exoplayer-hls", version.ref = "exo" }
+exo-rtsp = { module = "com.google.android.exoplayer:exoplayer-rtsp", version.ref = "exo" }
+exo-rtmp = { module = "com.google.android.exoplayer:extension-rtmp", version.ref = "exo" }
+exo-mediasession = { module = "com.google.android.exoplayer:extension-mediasession", version.ref = "exo" }
+koin = { module = "io.insert-koin:koin-android", version.ref = "koin" }
+butterknife = { module = "com.jakewharton:butterknife", version.ref = "butterknife" }
+butterknife-compiler = { module = "com.jakewharton:butterknife-compiler", version.ref = "butterknife" }
+timber = { module = "com.jakewharton.timber:timber", version.ref = "timber" }
+indicator = { module = "com.github.hackware1993:MagicIndicator", version.ref = "indicator" }
+recycleradapter = { module = "com.github.CymChad:BaseRecyclerViewAdapterHelper", version.ref = "recycleradapter" }
+leakcanary = { module = "com.squareup.leakcanary:leakcanary-android", version.ref = "leakcanary" }
+androidx-support = { module = "androidx.legacy:legacy-support-v4", version.ref = "androidx-support" }
+androidx-design = { module = "com.google.android.material:material", version.ref = "design" }
+androidx-flexbox = { module = "com.google.android.flexbox:flexbox", version.ref = "flexbox" }
+androidx-fragment = { module = "androidx.fragment:fragment", version.ref = "androidx-fragment" }
+androidx-paging = { module = "androidx.paging:paging-runtime", version.ref = "androidx-paging" }
+androidx-constraint = { module = "androidx.constraintlayout:constraintlayout", version.ref = "androidx-constraintlayout" }
+aliyun-player = { module = "com.aliyun.sdk.android:AliyunPlayer", version.ref = "aliyun-player" }
+splitties-appctx = { module = "com.louiscad.splitties:splitties-appctx", version.ref = "splitties_version" }
+splitties-service = { module = "com.louiscad.splitties:splitties-systemservices", version.ref = "splitties_version" }
+splitties-snackbar = { module = "com.louiscad.splitties:splitties-snackbar", version.ref = "splitties_version" }
+splitties-toast = { module = "com.louiscad.splitties:splitties-toast", version.ref = "splitties_version" }
+splitties-intents = { module = "com.louiscad.splitties:splitties-intents", version.ref = "splitties_version" }
+splitties-recyclerview = { module = "com.louiscad.splitties:splitties-views-recyclerview", version.ref = "splitties_version" }
+splitties-permissions = { module = "com.louiscad.splitties:splitties-permissions", version.ref = "splitties_version" }
+splitties-views-dsl = { module = "com.louiscad.splitties:splitties-fun-pack-android-base-with-views-dsl", version.ref = "splitties_version" }
+banner = { module = "io.github.youth5201314:banner", version.ref = "banner" }
+
+
+

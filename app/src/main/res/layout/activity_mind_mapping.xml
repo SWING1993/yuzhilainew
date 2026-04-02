@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="@color/white">
+
+    <com.sharker.view.TitleBar
+        android:id="@+id/tool_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@android:color/white"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:navigationIcon="@mipmap/ic_back_grey"
+        app:title="思维导图" />
+
+    <View
+        android:id="@+id/view_mapping"
+        android:layout_width="match_parent"
+        android:layout_height="0.5dp"
+        android:background="#D2D2D2"
+        app:layout_constraintTop_toBottomOf="@+id/tool_bar" />
+
+    <LinearLayout
+        android:id="@+id/ll_mapping"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/public_dimen19dp"
+        android:paddingBottom="@dimen/public_dimen17dp"
+        android:orientation="horizontal"
+        android:gravity="center_horizontal"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/view_mapping">
+
+        <ImageView
+            android:layout_width="@dimen/public_dimen29dp"
+            android:layout_height="@dimen/public_dimen29dp"
+            android:src="@mipmap/icon_yuzhilai_normal" />
+
+        <TextView
+            android:layout_marginLeft="@dimen/public_dimen4dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="预知来"
+            android:layout_gravity="center"
+            android:textColor="#ff666666"
+            android:textSize="16sp" />
+        <View
+            android:layout_width="1dp"
+            android:layout_height="18dp"
+            android:layout_gravity="center"
+            android:layout_marginLeft="@dimen/public_dimen4dp"
+            android:background="#D7D7D7"/>
+        <TextView
+            android:id="@+id/tv_mapping_lecturer"
+            android:layout_width="80dp"
+            android:layout_height="22dp"
+            tools:text="高铭均讲书"
+            android:layout_gravity="center"
+            android:layout_marginLeft="@dimen/public_dimen4dp"
+            android:textColor="#ff333333"
+            android:textSize="16sp"
+            />
+    </LinearLayout>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+
+        android:clipToPadding="false"
+        android:overScrollMode="never"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:paddingBottom="50dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/ll_mapping" />
+
+    <include
+        android:id="@+id/include_buy"
+        layout="@layout/include_details_buy"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent" />
+    <!--    <ImageView-->
+    <!--        android:layout_width="319dp"-->
+    <!--        android:layout_height="260dp"-->
+    <!--        android:src=""-->
+    <!--        app:layout_constraintEnd_toEndOf="parent"-->
+    <!--        app:layout_constraintStart_toStartOf="parent"-->
+    <!--        app:layout_constraintTop_toTopOf="parent"-->
+    <!--        />-->
+</androidx.constraintlayout.widget.ConstraintLayout>

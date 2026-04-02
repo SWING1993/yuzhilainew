@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_marginTop="@dimen/public_dimen14dp"
+    android:layout_marginLeft="@dimen/public_dimen12dp"
+    android:layout_marginRight="@dimen/public_dimen12dp"
+    android:background="@drawable/shape_solid_ffffffff_r4">
+
+    <TextView
+        android:layout_marginTop="@dimen/public_dimen16dp"
+        android:id="@+id/tv_order_lecture_host_number"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        tools:text="团长账号：18080808080"
+        android:layout_marginLeft="@dimen/public_dimen10dp"
+        android:textColor="#ff666666"
+        android:textSize="@dimen/public_dimen14dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tv_order_lecture_secondary_number"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/public_dimen8dp"
+        android:layout_marginLeft="@dimen/public_dimen10dp"
+        tools:text="拼友账号：18040404040"
+        android:textColor="#ff666666"
+        android:textSize="@dimen/public_dimen14dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tv_order_lecture_host_number" />
+    <ImageView
+        android:id="@+id/img_order_lecture_icon"
+        android:layout_width="@dimen/public_dimen89dp"
+        android:layout_height="@dimen/public_dimen85dp"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:visibility="gone"
+        tools:visibility="visible"
+        android:src="@drawable/icon_entry_group"
+        />
+
+    <TextView
+        android:id="@+id/tv_order_lecture_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/public_dimen25dp"
+        android:layout_marginTop="@dimen/public_dimen8dp"
+        tools:text="策略班：年中小促"
+        android:textColor="#ff666666"
+        android:textSize="@dimen/public_dimen14dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tv_order_lecture_secondary_number" />
+
+    <TextView
+        android:id="@+id/tv_order_lecture_price"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        tools:text="团购价：1000元"
+        android:textColor="#ff666666"
+        android:textSize="@dimen/public_dimen14dp"
+        android:layout_marginLeft="@dimen/public_dimen25dp"
+        android:layout_marginTop="@dimen/public_dimen8dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+
+        app:layout_constraintTop_toBottomOf="@+id/tv_order_lecture_title"
+        />
+    <TextView
+        android:id="@+id/tv_order_lecture_user_price"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        tools:text="价格：1000元"
+        android:textColor="#ff666666"
+        android:textSize="@dimen/public_dimen14dp"
+        android:layout_marginLeft="@dimen/public_dimen38dp"
+        android:layout_marginTop="@dimen/public_dimen8dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tv_order_lecture_price"
+        />
+    <TextView
+        android:id="@+id/tv_order_lecture_time"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        tools:text="报名时间：2023.05.10 10:30:20"
+        android:textColor="#ff666666"
+        android:textSize="@dimen/public_dimen14dp"
+        android:layout_marginBottom="@dimen/public_dimen15dp"
+        android:layout_marginLeft="@dimen/public_dimen10dp"
+        android:layout_marginTop="@dimen/public_dimen8dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tv_order_lecture_user_price"
+        />
+    <Space
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/public_dimen15dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tv_order_lecture_time" />
+</androidx.constraintlayout.widget.ConstraintLayout>

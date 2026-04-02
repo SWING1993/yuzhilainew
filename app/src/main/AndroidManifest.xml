@@ -1,0 +1,356 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.sharker">
+
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.READ_CONTACTS" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+    <uses-permission android:name="android.permission.ACCESS_ALL_DOWNLOADS" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.GET_TASKS" />
+    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+    <uses-permission android:name="android.permission.REORDER_TASKS" />
+    <!--
+在应用的AndroidManifest.xml添加如下<queries>标签
+            从Android 11开始，必须要在AndroidManifest.xml清单文件中加入query权限申请，
+            才能检测到手机上安装的三方应用包安装状态，否则会出现“错误码2008：
+            没有安装应用”、“请先安装微信/QQ/微博/企业微信/钉钉/支付宝客户端”等现象
+    -->
+    <queries>
+
+        <!-- 指定微信包名 -->
+        <package android:name="com.tencent.mm" />
+    </queries>
+
+    <application
+        android:name=".app.SophixStubApplication"
+        android:allowBackup="false"
+        android:icon="@mipmap/icon_yuzhilai_normal"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:hardwareAccelerated="true"
+        android:usesCleartextTraffic="true"
+        android:theme="@style/AppTheme"
+        tools:replace="android:allowBackup">
+        <activity
+            android:name=".NewGrouperInviteActivity"
+            android:exported="false">
+            <meta-data
+                android:name="android.app.lib_name"
+                android:value="" />
+        </activity>
+        <activity
+            android:name=".LiveTopicActivity"
+            android:exported="false">
+            <meta-data
+                android:name="android.app.lib_name"
+                android:value="" />
+        </activity>
+        <activity
+            android:name=".ActivityKickOutActivity"
+            android:exported="false">
+            <meta-data
+                android:name="android.app.lib_name"
+                android:value="" />
+        </activity>
+
+        <meta-data
+            android:name="com.aliyun.alivc_license.licensekey"
+            android:value="8oW0YBpmKsuqRHmP65d241ff6a53142299c4a3a4b4c40b8d2" />
+        <meta-data
+            android:name="com.aliyun.alivc_license.licensefile"
+            android:value="assets/AliVideoCert.crt" />
+
+        <activity
+            android:name=".ui.LoginInActivity"
+            android:exported="false"
+            android:launchMode="singleTop" />
+        <activity
+            android:name=".ui.lesson.activity.AudioListActivity"
+            android:exported="false"
+            android:launchMode="singleTask" />
+        <activity
+            android:name=".ui.user.activity.CustomerSearchActivity"
+            android:exported="false" />
+        <activity android:name=".ui.user.activity.CustomerProfileAnalysisActivity" />
+        <activity android:name=".ui.main.ScanActivity" />
+        <activity android:name=".ui.user.activity.StoreListActivity" />
+        <activity android:name=".ui.user.activity.StoreHealthActivity" />
+        <activity
+            android:name=".ui.user.activity.StoreDataActivity"
+            android:launchMode="singleTask" />
+        <activity android:name=".ui.shop.activity.ShoppingCartActivity" />
+        <activity android:name=".ui.lesson.activity.CoursePayActivity" />
+        <activity android:name=".ui.user.activity.RechargeActivity" />
+        <activity android:name=".ui.user.activity.ApplyForAgentReslutActivity" />
+        <activity android:name=".ui.user.activity.ConsumptionStatisticsActivity" />
+        <activity android:name=".ui.user.activity.CommissionOrderActivity" />
+        <activity android:name=".ui.user.activity.UserHistoryActivity" />
+        <activity android:name=".ui.user.activity.OrderTypesActivity" />
+        <activity android:name=".ui.user.activity.UserInformationActivity" />
+        <activity android:name=".ui.user.activity.PersonalBackActivity" />
+        <activity android:name=".ui.interperBook.InterperBookActivity" />
+
+        <activity android:name=".ui.interperBook.InterperBookDetailsActivity"
+            android:configChanges="layoutDirection|keyboardHidden|orientation|screenSize|screenLayout|smallestScreenSize|uiMode"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait" />
+        <activity android:name=".ui.interperBook.MindMappingActivity" />
+        <activity android:name=".ui.interperBook.InterpretActivity" />
+
+        <activity
+            android:name=".image.picker.ImageCropActivity"
+            android:configChanges="orientation|keyboardHidden|screenSize"
+            android:label="@string/title_activity_image_crop" />
+        <activity android:name=".ui.user.activity.TestHistoryActivity" />
+
+        <meta-data
+            android:name="android.notch_support"
+            android:value="true" />
+        <meta-data
+            android:name="android.max_aspect"
+            android:value="2.34" />
+        <meta-data
+            android:name="notch.config"
+            android:value="portrait|landscape" /> <!-- 阿里推送相关配置  start -->
+        <meta-data
+            android:name="com.alibaba.app.appkey"
+            android:value="24708088" />
+        <meta-data
+            android:name="com.alibaba.app.appsecret"
+            android:value="fa44907bcfc4db07e9b652472cc47fd6" />
+        <meta-data
+            android:name="com.huawei.hms.client.appid"
+            android:value="appid=100072371" /> <!-- 阿里推送相关配置  end -->
+        <activity
+            android:name=".ui.main.SplashActivity"
+            android:exported="true"
+            android:theme="@style/AppTheme.Launcher">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".ui.main.MainActivity"
+            android:configChanges="orientation|keyboardHidden|screenSize|smallestScreenSize|screenLayout|uiMode"
+            android:launchMode="singleTask"
+            android:windowSoftInputMode="stateAlwaysHidden|adjustResize" />
+        <activity android:name=".ui.user.activity.AssembleActivity" />
+        <activity
+            android:name=".ui.consult.action.ConsultDetailActivity"
+            android:configChanges="keyboard|keyboardHidden|orientation|screenSize|screenLayout|smallestScreenSize|uiMode"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.consult.action.ConsultCaseActivity"
+            android:exported="true" />
+        <activity
+            android:name=".wxapi.WXPayEntryActivity"
+            android:configChanges="keyboardHidden|orientation|screenSize"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
+        <activity
+            android:name=".wxapi.WXEntryActivity"
+            android:configChanges="keyboardHidden|orientation|screenSize"
+            android:exported="true"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+        <activity
+            android:name=".ui.lesson.activity.HotKnowledgeActivity"
+            android:configChanges="keyboardHidden|orientation|screenSize"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.lesson.activity.VideoCourseActivity"
+            android:configChanges="layoutDirection|keyboardHidden|orientation|screenSize|screenLayout|smallestScreenSize|uiMode"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait" />
+        <activity android:name=".ui.user.activity.ApplyMemberActivity" />
+        <activity android:name=".ui.shop.activity.PaySuccessActivity" />
+        <activity android:name=".ui.group.activity.GroupMessageActivity" />
+        <activity android:name=".ui.group.activity.MemberDetailActivity" />
+        <activity android:name=".ui.group.activity.GroupDetailActivity" />
+        <activity android:name=".ui.group.activity.AddGrouperActivity" />
+        <activity android:name=".ui.group.activity.ContactActivity" />
+        <activity android:name=".ui.group.activity.NewGroupActivity" />
+        <activity android:name=".ui.group.activity.MyGroupActivity" />
+        <activity android:name=".ui.lesson.activity.TestScoreActivity" />
+        <activity android:name=".ui.lesson.activity.CourseTestActivity" />
+        <activity android:name=".ui.user.activity.SignInActivity" />
+        <activity android:name=".ui.lesson.activity.LearnTimeActivity" />
+        <activity android:name=".ui.lesson.activity.PlayHistoryActivity" />
+        <activity android:name=".ui.user.activity.MessageActivity" />
+        <activity android:name=".ui.user.activity.MyOrderActivity" />
+        <activity android:name=".ui.shop.activity.AddressDetailActivity" />
+        <activity android:name=".ui.shop.activity.AddressListActivity" />
+        <activity android:name=".ui.shop.activity.InputInvoiceActivity" />
+        <activity android:name=".ui.shop.activity.OrderConfirmActivity" />
+        <activity android:name=".ui.shop.activity.BookDetailActivity" />
+        <activity android:name=".ui.user.activity.InviteActivity" />
+        <activity android:name=".ui.user.activity.PurchaseRecordActivity" />
+        <activity android:name=".ui.user.activity.InviteRecordActivity" />
+        <activity android:name=".ui.lesson.activity.SearchActivity" />
+        <activity android:name=".ui.user.activity.MyCollectActivity" />
+        <activity android:name=".ui.lesson.activity.CollegeCourseActivity" />
+        <activity android:name=".ui.user.activity.PersonalInfoActivity" />
+        <activity android:name=".ui.user.activity.AboutUsActivity" />
+        <activity android:name=".ui.user.activity.SetupActivity" />
+        <activity android:name=".ui.user.activity.AccountActivity" />
+        <activity android:name=".ui.user.activity.OnlineCounselActivity" />
+        <activity android:name=".ui.user.activity.ExpressActivity" />
+        <activity android:name=".ui.user.activity.AccountSetActivity" />
+        <activity android:name=".ui.user.activity.ModifyPhoneActivity" />
+
+        <activity
+            android:name=".ui.live.action.LiveBrowseActivity"
+            android:configChanges="keyboard|keyboardHidden|orientation|screenSize|screenLayout|smallestScreenSize|uiMode"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden|adjustResize" />
+        <activity android:name=".image.picker.AlbumSelectActivity" />
+        <activity
+            android:name=".ui.main.UriSchemeProcessActivity"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:noHistory="true"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme.Launcher">
+            <intent-filter>
+                <data
+                    android:host="linkedme"
+                    android:scheme="yuzhilai" />
+
+                <action android:name="android.intent.action.VIEW" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+            </intent-filter>
+
+            <!-- APP Links方式,Android 23版本及以后支持 -->
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+
+                <data
+                    android:host="lkme.cc"
+                    android:pathPrefix="/4nD"
+                    android:scheme="https" />
+                <data
+                    android:host="lkme.cc"
+                    android:pathPrefix="/4nD"
+                    android:scheme="http" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".ui.main.MiddleActivity"
+            android:noHistory="true"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.main.H5Activity"
+            android:configChanges="orientation|screenSize|keyboardHidden"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden|adjustNothing" />
+        <activity android:name=".ui.user.activity.RulerActivity" />
+        <activity
+            android:name=".image.browse.ImagePreviewActivity"
+            android:theme="@style/Theme.ImagePreview" />
+        <activity android:name=".ui.user.activity.DataLoginActivity" />
+        <activity
+            android:name=".ui.lesson.activity.AudioBrowseActivity"
+            android:exported="false"
+            android:launchMode="singleTask">
+            <intent-filter>
+                <action android:name="android.media.action.MEDIA_PLAY_FROM_SEARCH" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".ui.lesson.ConsultantDetailActivity" />
+        <activity android:name=".ui.UnRegisterActivity" />
+        <activity android:name=".ui.LoginPhoneActivity" />
+        <activity android:name=".ui.LoginCheckActivity" />
+        <activity android:name=".ui.MyNoteActivity" />
+        <activity android:name=".ui.MyLearnActivity" />
+        <activity android:name=".ui.group.activity.GroupKickOutActivity" />
+        <activity android:name=".ui.group.activity.NewGrouperInviteActivity" />
+        <activity android:name=".ui.LiveTopicActivity"
+            android:exported="true"/>
+        <activity android:name=".ui.entry.MyEntryActivity"/>
+        <activity android:name=".ui.user.activity.SelfActivity"/>
+        <activity android:name=".ui.user.activity.ParkActivity"/>
+        <activity android:name=".ui.user.activity.ParkActivity1"/>
+        <activity android:name=".ui.user.activity.TeachActivity"/>
+        <activity
+            android:name=".ui.user.activity.TeachPlayActivity"
+            android:configChanges="keyboard|keyboardHidden|orientation|screenSize|screenLayout|smallestScreenSize|uiMode"
+            android:screenOrientation="portrait" />
+        <activity android:name=".ui.entry.MySpellGroupActivity" />
+        <service android:name=".player.PlaybackService" />
+        <service
+            android:name=".ui.lesson.activity.CourseIntentService"
+            android:exported="false"
+            android:permission="android.permission.BIND_JOB_SERVICE" />
+
+        <receiver
+            android:name=".receiver.NetChangedReceiver"
+            android:enabled="true"
+            android:exported="false" />
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileProvider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/new_app_file_paths" />
+        </provider>
+
+        <receiver
+            android:name="androidx.media.session.MediaButtonReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.MEDIA_BUTTON" />
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name="com.taobao.accs.EventReceiver"
+            android:exported="true"
+            tools:node="merge">
+            <intent-filter tools:node="remove">
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+            </intent-filter>
+        </receiver>
+
+        <service
+            android:name=".voice.AudioService"
+            android:enabled="true"
+            android:exported="true"
+            tools:ignore="ExportedService">
+            <intent-filter>
+                <action android:name="android.media.browse.MediaBrowserService" />
+            </intent-filter>
+        </service>
+        <service
+            android:name=".service.AliyunPushService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.alibaba.push2.action.NOTIFICATION_OPENED" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.alibaba.push2.action.NOTIFICATION_REMOVED" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.alibaba.sdk.android.push.RECEIVE" />
+            </intent-filter>
+        </service>
+    </application>
+
+</manifest>

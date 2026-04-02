@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_white_radius_8_8">
+
+
+    <!--    <TextView-->
+    <!--        android:id="@+id/tv_copy"-->
+    <!--        android:layout_width="0dp"-->
+    <!--        android:layout_height="wrap_content"-->
+    <!--        android:layout_marginTop="20dp"-->
+    <!--        android:drawableTop="@mipmap/icon_wx_share"-->
+    <!--        android:drawablePadding="8dp"-->
+    <!--        android:gravity="center"-->
+    <!--        android:paddingTop="5dp"-->
+    <!--        android:paddingBottom="5dp"-->
+    <!--        android:text="@string/wx"-->
+    <!--        android:textColor="@color/mine_shaft"-->
+    <!--        android:textSize="12sp"-->
+    <!--        app:layout_constraintBottom_toBottomOf="@id/tv_wx"-->
+    <!--        app:layout_constraintEnd_toEndOf="parent"-->
+    <!--        app:layout_constraintStart_toEndOf="@id/tv_wx_circle"-->
+    <!--        app:layout_constraintTop_toTopOf="@id/tv_wx"  />-->
+
+    <TextView
+        android:id="@+id/tv_save"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:drawableTop="@drawable/ic_save"
+        android:drawablePadding="4dp"
+        android:gravity="center"
+        android:paddingTop="5dp"
+        android:paddingBottom="18dp"
+        android:text="保存图片"
+        android:textColor="@color/mine_shaft"
+        android:textSize="12sp"
+        app:layout_constraintEnd_toStartOf="@id/tv_wx"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tv_wx"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:drawableTop="@drawable/ic_ic_self_weixin"
+        android:drawablePadding="4dp"
+        android:gravity="center"
+        android:paddingTop="5dp"
+        android:paddingBottom="18dp"
+        android:text="分享至微信"
+        android:textColor="@color/mine_shaft"
+        android:textSize="12sp"
+        app:layout_constraintBottom_toBottomOf="@id/tv_save"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/tv_save"
+        app:layout_constraintTop_toTopOf="@id/tv_save" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

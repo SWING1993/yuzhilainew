@@ -1,0 +1,9 @@
+<resources>
+    <!-- 飘星 -->
+    <dimen name="heart_anim_bezier_x_rand">50.0dp</dimen>
+    <dimen name="heart_anim_length">100.0dp</dimen>
+    <dimen name="heart_anim_length_rand">350.0dp</dimen>
+
+    <dimen name="design_bottom_navigation_margin">12dp</dimen>
+    <dimen name="px1">1px</dimen>
+</resources>

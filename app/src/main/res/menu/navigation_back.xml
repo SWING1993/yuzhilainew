@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/navigation_user"
+        android:icon="@drawable/selector_back_user"
+        android:title="@string/user_back" />
+
+    <item
+        android:id="@+id/navigation_order"
+        android:icon="@drawable/selector_back_order"
+        android:title="@string/order_back" />
+
+    <item
+        android:id="@+id/navigation_statistics"
+        android:icon="@drawable/selector_back_statistics"
+        android:title="@string/statistics_back" />
+
+</menu>

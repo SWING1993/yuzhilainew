@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+
+    tools:context=".ui.user.activity.MyProfitActivity">
+
+    <com.sharker.widget.TopBar
+        android:id="@+id/top_bar"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <FrameLayout
+        android:id="@+id/fl_top"
+        android:layout_width="0dp"
+        android:layout_height="164dp"
+        android:background="@drawable/bg_ff654f_shadow_3"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/top_bar" />
+
+    <TextView
+        android:id="@+id/tv_withdraw_desc"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="14dp"
+        android:layout_marginTop="20dp"
+        android:text="@string/can_withdraw_amount"
+        android:textColor="@color/white"
+        android:textSize="14sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/fl_top" />
+
+    <Button
+        android:id="@+id/bn_detail"
+        android:layout_width="92dp"
+        android:layout_height="30dp"
+        android:layout_marginTop="52dp"
+        android:layout_marginEnd="14dp"
+        android:background="@drawable/bg_white_15"
+        android:drawableStart="@mipmap/icon_profit_mark"
+        android:drawablePadding="5dp"
+        android:paddingStart="10dp"
+        android:paddingEnd="10dp"
+        android:text="@string/profit_detail"
+        android:textColor="#ff654f"
+        android:textSize="13sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/fl_top" />
+
+    <TextView
+        android:id="@+id/tv_withdraw"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:shadowColor="#619a5107"
+        android:shadowDx="0"
+        android:shadowDy="3"
+        android:shadowRadius="4"
+        android:text="@string/money_undefined"
+        android:textColor="@color/white"
+        android:textSize="45sp"
+        app:layout_constraintBottom_toBottomOf="@id/bn_detail"
+        app:layout_constraintStart_toStartOf="@id/tv_withdraw_desc"
+        app:layout_constraintTop_toTopOf="@id/bn_detail" />
+
+    <TextView
+        android:id="@+id/tv_total_account_desc"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="18dp"
+        android:text="@string/total2account"
+        android:textColor="@color/white"
+        android:textSize="14sp"
+        app:layout_constraintStart_toStartOf="@id/tv_withdraw_desc"
+        app:layout_constraintTop_toBottomOf="@id/bn_detail" />
+
+    <TextView
+        android:id="@+id/tv_accounted_desc"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/current_withdrawals"
+        android:textColor="@color/white"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toEndOf="@id/bn_detail"
+        app:layout_constraintStart_toEndOf="@id/tv_total_account_desc"
+        app:layout_constraintTop_toTopOf="@id/tv_total_account_desc" />
+
+    <TextView
+        android:id="@+id/tv_total_account"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:shadowColor="#619a5107"
+        android:shadowDx="0"
+        android:shadowDy="3"
+        android:shadowRadius="4"
+        android:text="@string/money_undefined"
+        android:textColor="@color/white"
+        android:textSize="20sp"
+        app:layout_constraintStart_toStartOf="@id/tv_withdraw_desc"
+        app:layout_constraintTop_toBottomOf="@id/tv_total_account_desc" />
+
+    <TextView
+        android:id="@+id/tv_accounted"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:shadowColor="#619a5107"
+        android:shadowDx="0"
+        android:shadowDy="3"
+        android:shadowRadius="4"
+        android:text="@string/money_undefined"
+        android:textColor="@color/white"
+        android:textSize="20sp"
+        app:layout_constraintStart_toStartOf="@id/tv_accounted_desc"
+        app:layout_constraintTop_toBottomOf="@id/tv_accounted_desc" />
+
+    <FrameLayout
+        android:id="@+id/fl_bot"
+        android:layout_width="0dp"
+        android:layout_height="144dp"
+        android:layout_marginTop="10dp"
+        android:background="@color/white"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/fl_top" />
+
+    <FrameLayout
+        android:id="@+id/divider_top"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_linearlayout_divider"
+        app:layout_constraintBottom_toTopOf="@id/divider_bot"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/fl_bot" />
+
+    <FrameLayout
+        android:id="@+id/divider_bot"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_linearlayout_divider"
+        app:layout_constraintBottom_toBottomOf="@id/fl_bot"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/divider_top" />
+
+    <TextView
+        android:id="@+id/tv_real_name_desc"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/real_name"
+        android:textColor="@color/mine_shaft"
+        android:textSize="16sp"
+        android:transitionName="@string/share_anim_transition3"
+        app:layout_constraintBottom_toTopOf="@id/divider_top"
+        app:layout_constraintStart_toStartOf="@id/tv_withdraw_desc"
+        app:layout_constraintTop_toTopOf="@id/fl_bot" />
+
+    <TextView
+        android:id="@+id/tv_alipay_number_desc"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/alipay_number"
+        android:textColor="@color/mine_shaft"
+        android:textSize="16sp"
+        android:transitionName="@string/share_anim_transition4"
+        app:layout_constraintBottom_toTopOf="@id/divider_bot"
+        app:layout_constraintStart_toStartOf="@id/tv_withdraw_desc"
+        app:layout_constraintTop_toBottomOf="@id/divider_top" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/withdraw_amount"
+        android:textColor="@color/mine_shaft"
+        android:textSize="16sp"
+        android:transitionName="@string/share_anim_transition4"
+        app:layout_constraintBottom_toBottomOf="@id/fl_bot"
+        app:layout_constraintStart_toStartOf="@id/tv_withdraw_desc"
+        app:layout_constraintTop_toBottomOf="@id/divider_bot" />
+
+    <TextView
+        android:id="@+id/tv_name_modify"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/modify"
+        android:textColor="#ff654f"
+        android:textSize="16sp"
+        app:layout_constraintBottom_toTopOf="@id/divider_top"
+        app:layout_constraintEnd_toEndOf="@id/bn_detail"
+        app:layout_constraintTop_toTopOf="@id/fl_bot" />
+
+    <TextView
+        android:id="@+id/tv_alipay_modify"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/modify"
+        android:textColor="#ff654f"
+        android:textSize="16sp"
+        app:layout_constraintBottom_toTopOf="@id/divider_bot"
+        app:layout_constraintEnd_toEndOf="@id/bn_detail"
+        app:layout_constraintTop_toBottomOf="@id/divider_top" />
+
+    <TextView
+        android:id="@+id/tv_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="25dp"
+        android:layout_marginEnd="25dp"
+        android:hint="@string/please_input_real_name"
+        android:textColor="@color/mine_shaft"
+        android:textColorHint="#969696"
+        android:textSize="16sp"
+        android:gravity="center_vertical"
+        android:transitionName="@string/share_anim_transition5"
+        app:layout_constraintBottom_toTopOf="@id/divider_top"
+        app:layout_constraintEnd_toStartOf="@id/tv_name_modify"
+        app:layout_constraintStart_toEndOf="@id/tv_real_name_desc"
+        app:layout_constraintTop_toTopOf="@id/fl_bot" />
+
+    <TextView
+        android:id="@+id/tv_alipay"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="25dp"
+        android:layout_marginEnd="25dp"
+        android:hint="@string/please_input_email_or_phone"
+        android:textColor="@color/mine_shaft"
+        android:textColorHint="#969696"
+        android:gravity="center_vertical"
+        android:textSize="16sp"
+        android:transitionName="@string/share_anim_transition6"
+        app:layout_constraintBottom_toTopOf="@id/divider_bot"
+        app:layout_constraintEnd_toStartOf="@id/tv_alipay_modify"
+        app:layout_constraintStart_toEndOf="@id/tv_alipay_number_desc"
+        app:layout_constraintTop_toBottomOf="@id/divider_top" />
+
+    <EditText
+        android:id="@+id/et_account"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="25dp"
+        android:layout_marginEnd="25dp"
+        android:hint="@string/please_input_withdraw_account"
+        android:textColor="@color/mine_shaft"
+        android:background="@null"
+        android:gravity="center_vertical"
+        android:maxLength="7"
+        android:inputType="numberDecimal"
+        android:textColorHint="#969696"
+        android:textSize="16sp"
+        android:transitionName="@string/share_anim_transition6"
+        app:layout_constraintBottom_toBottomOf="@id/fl_bot"
+        app:layout_constraintEnd_toStartOf="@id/tv_alipay_modify"
+        app:layout_constraintStart_toEndOf="@id/tv_alipay_number_desc"
+        app:layout_constraintTop_toBottomOf="@id/divider_bot" />
+
+    <Button
+        android:id="@+id/bn_withdraw"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:layout_marginTop="45dp"
+        android:background="@drawable/selector_enable_ff654f_d6d6d6_24"
+        android:textSize="18sp"
+        android:enabled="false"
+        android:textColor="@color/mine_shaft"
+        android:text="@string/withdraw"
+        android:transitionName="@string/share_anim_transition7"
+        app:layout_constraintEnd_toEndOf="@id/bn_detail"
+        app:layout_constraintStart_toStartOf="@id/tv_withdraw_desc"
+        app:layout_constraintTop_toBottomOf="@id/fl_bot" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--    店务数据-->
+    <string-array name="storeData">
+        <item>门店13大数据</item>
+        <item>美容师13大数据</item>
+        <item>顾客群洞察</item>
+    </string-array>
+
+    <!--门店（/美容师）13大数据-->
+    <string-array name="data13Labels">
+        <item>首次体验\n客人数</item>
+        <item>多次体验\n客人数</item>
+        <item>@string/synergy_customers</item>
+        <item>护理客流</item>
+        <item>达标客流</item>
+        <item>护理实耗\n（元）</item>
+        <item>平均单次护\n理实耗（元）</item>
+        <item>实耗项目\n数</item>
+        <item>@string/given_items</item>
+        <item>@string/basic_performances</item>
+        <item>@string/cooperated_performances</item>
+        <item>到店会员\n数</item>
+        <item>活跃会员\n数</item>
+    </string-array>
+
+    <!--增效客人数-->
+    <string-array name="synergyCustomers">
+        <item>增效</item>
+        <item> 升卡</item>
+    </string-array>
+
+    <!--赠送项目数-->
+    <string-array name="givenItems">
+        <item>新客</item>
+        <item> 老客</item>
+    </string-array>
+
+    <!--基础业绩-->
+    <string-array name="basicPerformances">
+        <item>新客</item>
+        <item> 家居</item>
+        <item> 基础</item>
+    </string-array>
+
+    <!--合作业绩-->
+    <string-array name="cooperatedPerformances">
+        <item>店内</item>
+        <item> 店外</item>
+    </string-array>
+
+    <!--顾客数据洞察-->
+    <string-array name="customersData">
+        <item>顾客年龄</item>
+        <item> 卡内余额</item>
+        <item> 年度消费</item>
+        <item> 留存时间</item>
+        <item> 休眠时间</item>
+    </string-array>
+
+    <!--顾客年龄数据-->
+    <string-array name="customersAgeData">
+        <item>21岁以下</item>
+        <item> 21–25岁</item>
+        <item> 26–30岁</item>
+        <item> 31–35岁</item>
+        <item> 36–40岁</item>
+        <item> 41–45岁</item>
+        <item> 46–50岁</item>
+        <item> 50岁以上</item>
+    </string-array>
+
+    <!--顾客留存数据-->
+    <string-array name="customersRetainData">
+        <item>1年以内</item>
+        <item>1–2年</item>
+        <item>2–3年</item>
+        <item>3–5年</item>
+        <item>5年以上</item>
+    </string-array>
+
+    <!--卡内余额数据-->
+    <string-array name="cardBalanceData">
+        <item>2千以内</item>
+        <item>2–5千</item>
+        <item>5千–1万</item>
+        <item>1–3万</item>
+        <item>3万以上</item>
+    </string-array>
+
+    <!--年度消费数据-->
+    <string-array name="yearSpendingData">
+        <item>1万以下</item>
+        <item>1–2万</item>
+        <item>2–3万</item>
+        <item>3–5万</item>
+        <item>5万以上</item>
+    </string-array>
+</resources>

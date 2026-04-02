@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set xmlns:android="http://schemas.android.com/apk/res/android">
+        <objectAnimator
+            android:propertyName="pathData"
+            android:valueFrom="M20,10V14"
+            android:valueTo="M20,2V22"
+            android:repeatMode="reverse"
+            android:repeatCount="infinite"
+            android:duration="800"
+            android:valueType="pathType" />
+</set>

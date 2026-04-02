@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginTop="16dp"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="申请注销账户："
+            android:textColor="@color/mine_shaft"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tv_tel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/main_color"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginTop="20dp"
+        android:lineSpacingExtra="8dp"
+        android:text="你提交的注册申请生效前，预知来团队请你仔细阅读，注销之后的相关变动："
+        android:textColor="@color/color909090"
+        android:textSize="13sp" />
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginTop="15dp"
+        android:lineSpacingExtra="12dp"
+        android:text="还在有效期的技能卡、大年卡将过期\n已购买的课程将无法观看\n已购买的线下课程、书籍数据将清空\n相关发票将无法开具\n积分和账户余额将清零\n学习时长将清零\n该账号下的其他一切相关数据将清空，无法继续使用且恢复"
+        android:textColor="#585858"
+        android:textSize="13sp" />
+
+    <TextView
+        android:id="@+id/tv_confirm"
+        android:layout_width="200dp"
+        android:layout_height="40dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="60dp"
+        android:background="@color/main_color"
+        android:gravity="center"
+        android:text="申请注销"
+        android:textColor="@color/white"
+        android:textSize="14sp" />
+</LinearLayout>

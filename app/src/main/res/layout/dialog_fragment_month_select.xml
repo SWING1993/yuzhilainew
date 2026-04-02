@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_white_radius_8_8">
+
+    <TextView
+        android:id="@+id/tv_choose"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="18dp"
+        android:text="@string/pick_time"
+        android:textColor="@color/mine_shaft"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tv_cancel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/ripple_white"
+        android:paddingStart="18dp"
+        android:paddingTop="6dp"
+        android:paddingEnd="18dp"
+        android:paddingBottom="6dp"
+        android:text="@string/cancel"
+        android:textColor="@color/mine_shaft"
+        android:textSize="16sp"
+        app:layout_constraintBottom_toBottomOf="@id/tv_choose"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/tv_choose" />
+
+    <TextView
+        android:id="@+id/tv_sure"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/ripple_white"
+        android:paddingStart="18dp"
+        android:paddingTop="6dp"
+        android:paddingEnd="18dp"
+        android:paddingBottom="6dp"
+        android:text="@string/sure"
+        android:textColor="#ff654f"
+        android:textSize="16sp"
+        app:layout_constraintBottom_toBottomOf="@id/tv_choose"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/tv_choose" />
+
+    <View
+        android:layout_width="0dp"
+        android:layout_height="40dp"
+        android:background="#ececec"
+        app:layout_constraintBottom_toBottomOf="@id/rv_year"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/rv_year" />
+
+    <com.sharker.widget.WheelView
+        android:id="@+id/rv_year"
+        android:layout_width="0dp"
+        android:layout_height="240dp"
+        android:layout_marginTop="10dp"
+        app:layout_constraintEnd_toStartOf="@id/rv_month"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tv_cancel"
+        app:npv_ShowCount="5" />
+
+    <com.sharker.widget.WheelView
+        android:id="@+id/rv_month"
+        android:layout_width="0dp"
+        android:visibility="gone"
+        android:layout_height="240dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/rv_year"
+        app:layout_constraintTop_toTopOf="@id/rv_year"
+        app:npv_ShowCount="5" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

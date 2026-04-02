@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:focusable="true"
+    android:focusableInTouchMode="true">
+
+    <com.sharker.widget.TopBar
+        android:id="@+id/top_bar"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tv_rise"
+        android:layout_width="0dp"
+        android:layout_height="45dp"
+        android:layout_marginTop="1dp"
+        android:background="@color/white"
+        android:gravity="center|start"
+        android:paddingStart="13dp"
+        android:paddingEnd="13dp"
+        android:text="@string/rise"
+        android:textColor="@color/mine_shaft"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/top_bar" />
+
+    <EditText
+        android:id="@+id/et_rise"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@color/white"
+        android:gravity="center_vertical"
+        android:hint="@string/input_rise"
+        android:maxLines="1"
+        android:paddingStart="13dp"
+        android:paddingEnd="13dp"
+        android:textColor="@color/mine_shaft"
+        android:textColorHint="#999999"
+        android:textSize="15sp"
+        app:layout_constraintBottom_toBottomOf="@id/tv_rise"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/tv_rise"
+        app:layout_constraintTop_toTopOf="@id/tv_rise" />
+
+    <TextView
+        android:id="@+id/tv_duty"
+        android:layout_width="0dp"
+        android:layout_height="45dp"
+        android:layout_marginTop="1dp"
+        android:background="@color/white"
+        android:gravity="center|start"
+        android:paddingStart="13dp"
+        android:paddingEnd="13dp"
+        android:text="@string/duty_paragraph"
+        android:textColor="@color/mine_shaft"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tv_rise" />
+
+    <EditText
+        android:id="@+id/et_duty"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@color/white"
+        android:gravity="center_vertical"
+        android:hint="@string/input_duty"
+        android:maxLines="1"
+        android:paddingStart="13dp"
+        android:paddingEnd="13dp"
+        android:textColor="@color/mine_shaft"
+        android:textColorHint="#999999"
+        android:textSize="15sp"
+        app:layout_constraintBottom_toBottomOf="@id/tv_duty"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/tv_duty"
+        app:layout_constraintTop_toTopOf="@id/tv_duty" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

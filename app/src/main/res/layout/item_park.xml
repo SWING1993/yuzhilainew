@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:padding="@dimen/public_dimen10dp"
+    android:layout_marginBottom="@dimen/public_dimen10dp"
+    android:id="@+id/cl_park"
+    android:background="@drawable/bg_white_3">
+    <TextView
+        android:id="@+id/tv_park_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        tools:text="2024年文硕第八届年中小促停车码"
+        android:textColor="#ff333333"
+        android:textSize="@dimen/public_dimen17dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        android:textStyle="bold"
+        />
+    <TextView
+        android:id="@+id/tv_park_introduce"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        tools:text="点击打开二维码 长按进行扫码出入"
+        android:layout_marginTop="@dimen/public_dimen5dp"
+        android:textColor="#ff999999"
+        android:textSize="@dimen/public_dimen14dp"
+        app:layout_constraintTop_toBottomOf="@+id/tv_park_title"
+        app:layout_constraintLeft_toLeftOf="parent"
+        />
+    <ImageView
+        android:id="@+id/iv_park_code"
+        android:layout_width="@dimen/public_dimen112dp"
+        android:layout_height="@dimen/public_dimen112dp"
+        tools:background="@color/cyan_50"
+        android:scaleType="fitCenter"
+        android:adjustViewBounds="true"
+        android:layout_marginTop="@dimen/public_dimen12dp"
+        app:layout_constraintTop_toBottomOf="@+id/tv_park_introduce"
+        app:layout_constraintLeft_toLeftOf="parent"
+        />
+    <TextView
+        android:id="@+id/tv_time"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        tools:text="2024.05.12 12:34"
+        android:textColor="#ff999999"
+        app:layout_constraintTop_toBottomOf="@+id/iv_park_code"
+        app:layout_constraintLeft_toLeftOf="parent"
+        android:textSize="@dimen/public_dimen13dp"
+        android:layout_marginTop="@dimen/public_dimen8dp"
+        />
+</androidx.constraintlayout.widget.ConstraintLayout>

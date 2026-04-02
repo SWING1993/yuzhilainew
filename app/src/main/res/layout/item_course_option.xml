@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:paddingTop="5dp"
+    android:paddingBottom="5dp">
+
+    <Space
+        android:layout_width="20dp"
+        android:layout_height="0dp" />
+
+    <ImageView
+        android:id="@+id/mark"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:contentDescription="@null" />
+
+    <Space
+        android:layout_width="10dp"
+        android:layout_height="0dp" />
+
+    <TextView
+        android:id="@+id/checkbox"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_vertical"
+        android:lineSpacingExtra="5dp"
+        android:textSize="15sp" />
+
+    <Space
+        android:layout_width="14dp"
+        android:layout_height="0dp" />
+
+</LinearLayout>

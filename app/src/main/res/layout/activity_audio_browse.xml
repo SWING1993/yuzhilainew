@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.sharker.view.TitleBar
+        android:id="@+id/tool_bar"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="#333333"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:navigationIcon="@mipmap/icon_down_back"
+        app:titleColor="@color/white" />
+
+    <View
+        android:id="@+id/top_bg"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="#333333"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHeight_percent="0.6"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tool_bar" />
+
+    <View
+        android:id="@+id/divider"
+        android:layout_width="0dp"
+        android:layout_height="1dp"
+        android:background="#666666"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tool_bar" />
+
+    <View
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@android:color/white"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/top_bg" />
+
+    <View
+        android:id="@+id/v_line"
+        android:layout_width="0dp"
+        android:layout_height="5dp"
+        android:layout_marginBottom="56dp"
+        android:background="@mipmap/bg_shadow_top"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <TextView
+        android:id="@+id/ib_list"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:drawablePadding="8dp"
+        android:gravity="center"
+        android:text="@string/list"
+        android:textColor="@color/color666666"
+        android:textSize="10sp"
+        app:drawableTopCompat="@drawable/ic_play_menu"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/ib_speed"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/v_line" />
+
+    <TextView
+        android:id="@+id/ib_speed"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:drawablePadding="8dp"
+        android:gravity="center"
+        android:text="@string/speed"
+        android:textColor="@color/color666666"
+        android:textSize="10sp"
+        app:drawableTopCompat="@drawable/ic_play_speed"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/ib_timer"
+        app:layout_constraintStart_toEndOf="@id/ib_list"
+        app:layout_constraintTop_toBottomOf="@id/v_line" />
+
+    <TextView
+        android:id="@+id/ib_timer"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:drawablePadding="8dp"
+        android:gravity="center"
+        android:text="@string/timing"
+        android:textColor="@color/color666666"
+        android:textSize="10sp"
+        app:drawableTopCompat="@drawable/ic_play_time"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/ib_share"
+        app:layout_constraintStart_toEndOf="@id/ib_speed"
+        app:layout_constraintTop_toBottomOf="@id/v_line"
+        tools:ignore="SmallSp" />
+
+    <TextView
+        android:id="@+id/ib_share"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:drawablePadding="8dp"
+        android:gravity="center"
+        android:text="@string/share"
+        android:textColor="@color/color666666"
+        android:textSize="10sp"
+        app:drawableTopCompat="@drawable/ic_play_share"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/ib_timer"
+        app:layout_constraintTop_toBottomOf="@id/v_line"
+        tools:ignore="SmallSp" />
+
+    <ImageButton
+        android:id="@+id/ib_toggle_state"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:background="@drawable/icon_333333_60"
+        android:contentDescription="@null"
+        android:src="@drawable/ic_play"
+        app:layout_constraintBottom_toBottomOf="@id/v_line"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/top_bg" />
+
+    <ImageButton
+        android:id="@+id/ib_backward"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_marginEnd="10dp"
+        android:background="?android:attr/selectableItemBackgroundBorderless"
+        android:contentDescription="@null"
+        android:src="@drawable/ic_play_backward"
+        app:layout_constraintBottom_toBottomOf="@id/ib_toggle_state"
+        app:layout_constraintEnd_toStartOf="@id/ib_toggle_state"
+        app:layout_constraintTop_toTopOf="@id/ib_toggle_state" />
+
+    <ImageButton
+        android:id="@+id/ib_forward"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_marginStart="10dp"
+        android:background="?android:attr/selectableItemBackgroundBorderless"
+        android:contentDescription="@null"
+        android:src="@drawable/ic_play_forward"
+        app:layout_constraintBottom_toBottomOf="@id/ib_toggle_state"
+        app:layout_constraintStart_toEndOf="@id/ib_toggle_state"
+        app:layout_constraintTop_toTopOf="@id/ib_toggle_state" />
+
+    <ImageButton
+        android:id="@+id/ib_back_15"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:background="?android:attr/selectableItemBackgroundBorderless"
+        android:contentDescription="@null"
+        android:src="@mipmap/icon_back_15"
+        app:layout_constraintBottom_toBottomOf="@id/ib_toggle_state"
+        app:layout_constraintEnd_toStartOf="@id/ib_backward"
+        app:layout_constraintTop_toTopOf="@id/ib_toggle_state" />
+
+    <ImageButton
+        android:id="@+id/ib_for_15"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:background="?android:attr/selectableItemBackgroundBorderless"
+        android:contentDescription="@null"
+        android:src="@mipmap/icon_forward_15"
+        app:layout_constraintBottom_toBottomOf="@id/ib_toggle_state"
+        app:layout_constraintStart_toEndOf="@id/ib_forward"
+        app:layout_constraintTop_toTopOf="@id/ib_toggle_state" />
+
+    <TextView
+        android:id="@+id/cur_time"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="14dp"
+        android:layout_marginTop="10dp"
+        android:text="--:--"
+        android:textColor="#333333"
+        android:textSize="12sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/top_bg"
+        tools:ignore="HardcodedText" />
+
+    <TextView
+        android:id="@+id/total_time"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:layout_marginEnd="14dp"
+        android:text="--:--"
+        android:textColor="#333333"
+        android:textSize="12sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/top_bg" />
+
+    <SeekBar
+        android:id="@+id/seekBar"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="6dp"
+        android:max="1000"
+        android:maxHeight="2dp"
+        android:minHeight="2dp"
+        android:paddingStart="0dp"
+        android:paddingEnd="0dp"
+        android:progressDrawable="@drawable/player_layer_progress_bar"
+        android:splitTrack="false"
+        android:thumb="@drawable/player_seek_bar_thumb"
+        app:layout_constraintBottom_toTopOf="@id/cur_time"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <ImageView
+        android:id="@+id/cover"
+        android:layout_width="225dp"
+        android:layout_height="225dp"
+        android:contentDescription="@null"
+        android:scaleType="centerCrop"
+        app:layout_constraintBottom_toTopOf="@id/tv_title"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/divider"
+        app:layout_constraintVertical_chainStyle="packed" />
+
+    <TextView
+        android:id="@+id/tv_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:textColor="@android:color/white"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@id/top_bg"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/cover" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

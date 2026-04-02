@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.sharker.widget.TopBar
+        android:id="@+id/top_bar"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <View
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@color/white"
+        app:layout_constraintBottom_toBottomOf="@+id/cb"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/top_bar" />
+
+    <TextView
+        android:id="@+id/label_name"
+        android:layout_width="wrap_content"
+        android:layout_height="35dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="20dp"
+        android:gravity="center_vertical"
+        android:text="@string/address_name"
+        android:textColor="@color/mine_shaft"
+        android:textSize="15sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/top_bar" />
+
+    <EditText
+        android:id="@+id/et_name"
+        android:layout_width="0dp"
+        android:layout_height="35dp"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginEnd="20dp"
+        android:background="@drawable/bg_fafafe_2_border_e3e4e6"
+        android:hint="@string/input_name"
+        android:paddingStart="10dp"
+        android:paddingEnd="10dp"
+        android:inputType="text"
+        android:textColor="@color/mine_shaft"
+        android:textColorHint="#999999"
+        android:textSize="12sp"
+        app:layout_constraintBaseline_toBaselineOf="@id/label_name"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/label_name" />
+
+    <TextView
+        android:id="@+id/label_phone"
+        android:layout_width="wrap_content"
+        android:layout_height="35dp"
+        android:layout_marginTop="15dp"
+        android:gravity="center_vertical"
+        android:text="@string/contact_number"
+        android:textColor="@color/mine_shaft"
+        android:textSize="15sp"
+        app:layout_constraintStart_toStartOf="@id/label_name"
+        app:layout_constraintTop_toBottomOf="@id/label_name" />
+
+    <EditText
+        android:id="@+id/et_phone"
+        android:layout_width="0dp"
+        android:layout_height="35dp"
+        android:background="@drawable/bg_fafafe_2_border_e3e4e6"
+        android:hint="@string/please_input_contact"
+        android:inputType="phone"
+        android:maxLength="11"
+        android:paddingStart="10dp"
+        android:paddingEnd="10dp"
+        android:textColor="@color/mine_shaft"
+        android:textColorHint="#999999"
+        android:textSize="12sp"
+        app:layout_constraintBaseline_toBaselineOf="@id/label_phone"
+        app:layout_constraintEnd_toEndOf="@id/et_name"
+        app:layout_constraintStart_toStartOf="@id/et_name" />
+
+    <TextView
+        android:id="@+id/label_area"
+        android:layout_width="wrap_content"
+        android:layout_height="35dp"
+        android:layout_marginTop="15dp"
+        android:gravity="center_vertical"
+        android:text="@string/address_"
+        android:textColor="@color/mine_shaft"
+        android:textSize="15sp"
+        app:layout_constraintStart_toStartOf="@id/label_name"
+        app:layout_constraintTop_toBottomOf="@id/label_phone" />
+
+    <TextView
+        android:id="@+id/tv_area"
+        android:layout_width="0dp"
+        android:layout_height="35dp"
+        android:background="@drawable/bg_fafafe_2_border_e3e4e6"
+        android:gravity="center_vertical"
+        android:hint="@string/please_input_area"
+        android:paddingStart="10dp"
+        android:paddingEnd="10dp"
+        android:textColor="@color/mine_shaft"
+        android:textColorHint="#999999"
+        android:textSize="12sp"
+        app:layout_constraintBaseline_toBaselineOf="@id/label_area"
+        app:layout_constraintEnd_toEndOf="@id/et_name"
+        app:layout_constraintStart_toStartOf="@id/et_name" />
+
+    <TextView
+        android:id="@+id/label_detail"
+        android:layout_width="wrap_content"
+        android:layout_height="35dp"
+        android:layout_marginTop="15dp"
+        android:gravity="center_vertical"
+        android:text="@string/detail_area"
+        android:textColor="@color/mine_shaft"
+        android:textSize="15sp"
+        app:layout_constraintStart_toStartOf="@id/label_name"
+        app:layout_constraintTop_toBottomOf="@id/label_area" />
+
+    <EditText
+        android:id="@+id/et_detail"
+        android:layout_width="0dp"
+        android:layout_height="60dp"
+        android:background="@drawable/bg_fafafe_2_border_e3e4e6"
+        android:gravity="top"
+        android:hint="@string/input_detail_area"
+        android:padding="10dp"
+        android:inputType="text"
+        android:textColor="@color/mine_shaft"
+        android:textColorHint="#999999"
+        android:textSize="12sp"
+        app:layout_constraintEnd_toEndOf="@id/et_name"
+        app:layout_constraintStart_toStartOf="@id/et_name"
+        app:layout_constraintTop_toTopOf="@id/label_detail" />
+
+    <Switch
+        android:id="@+id/cb"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:paddingTop="15dp"
+        android:paddingBottom="15dp"
+        android:switchMinWidth="45dp"
+        android:text="@string/set_default_address"
+        android:textColor="@color/mine_shaft"
+        android:textSize="15sp"
+        android:checked="false"
+        android:thumb="@drawable/bg_switch_thumb"
+        android:track="@drawable/selector_switch_track"
+        app:layout_constraintEnd_toEndOf="@id/et_name"
+        app:layout_constraintStart_toStartOf="@id/label_name"
+        app:layout_constraintTop_toBottomOf="@id/et_detail" />
+
+    <TextView
+        android:id="@+id/sure"
+        android:layout_width="0dp"
+        android:layout_height="45dp"
+        android:background="#ff654f"
+        android:gravity="center"
+        android:textColor="@color/white"
+        android:textSize="18sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

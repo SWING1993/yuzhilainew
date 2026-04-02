@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+
+    <ImageView
+        android:id="@+id/img_item_book"
+        android:layout_width="@dimen/public_dimen66dp"
+        android:layout_height="@dimen/public_dimen88dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:scaleType="fitXY"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="@dimen/public_dimen5dp"
+        tools:background="@color/color909090"
+        />
+
+    <TextView
+        android:id="@+id/tv_item_book_sign"
+        android:layout_width="@dimen/public_dimen26dp"
+        android:layout_height="@dimen/public_dimen13dp"
+       app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:gravity="center"
+        android:background="@drawable/shape_solid_fff31414_r3"
+        android:text="NEW"
+        android:textColor="#ffffffff"
+     android:textSize="@dimen/public_dimen10dp"
+     android:layout_marginLeft="@dimen/public_dimen45dp" />
+    <TextView
+        android:id="@+id/tv_lecturer_type"
+        android:layout_width="@dimen/public_dimen42dp"
+        android:layout_height="@dimen/public_dimen12dp"
+        android:background="@drawable/bg_interperbook_tag"
+        android:gravity="center"
+        android:textColor="@android:color/white"
+        android:textSize="8sp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@id/img_item_book"
+        app:layout_constraintStart_toStartOf="@id/img_item_book"
+   />
+
+    <TextView
+        android:id="@+id/tv_item_home_book_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:maxLines="1"
+        android:ellipsize="end"
+        android:layout_marginLeft="@dimen/public_dimen8dp"
+        app:layout_constraintLeft_toRightOf="@+id/img_item_book"
+        app:layout_constraintTop_toTopOf="@+id/img_item_book"
+        app:layout_constraintEnd_toEndOf="parent"
+        tools:text="化茧成蝶:李宁向左，俞敏洪向右化茧成蝶:李宁向左，"
+        android:textColor="#ff333333"
+        android:textStyle="bold"
+        app:layout_constraintStart_toEndOf="@id/img_item_book"
+        android:textSize="@dimen/public_dimen14dp"
+        />
+
+    <TextView
+        android:id="@+id/tv_item_home_book_subtitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/public_dimen6dp"
+        tools:text="李宁-从体操王子到商业巨子的华丽转身。这里
+是富文本简介内容。"
+        android:layout_marginLeft="@dimen/public_dimen8dp"
+        app:layout_constraintLeft_toRightOf="@+id/img_item_book"
+        app:layout_constraintTop_toBottomOf="@+id/tv_item_home_book_title"
+        app:layout_constraintStart_toEndOf="@id/img_item_book"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:maxLines="2"
+        android:ellipsize="end"
+        android:textColor="#ff666666"
+        android:textSize="@dimen/public_dimen12dp"
+        />
+    <TextView
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:id="@+id/tv_item_home_book_views"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        tools:text="748736人次"
+        android:textColor="#ff999999"
+        android:gravity="center"
+        android:drawablePadding="@dimen/public_dimen6dp"
+        android:layout_marginLeft="@dimen/public_dimen8dp"
+        android:textSize="@dimen/public_dimen11dp"
+        android:layout_marginBottom="@dimen/public_dimen5dp"
+        app:layout_constraintLeft_toRightOf="@+id/img_item_book"
+        app:drawableStartCompat="@mipmap/icon_look"
+        />
+</androidx.constraintlayout.widget.ConstraintLayout>

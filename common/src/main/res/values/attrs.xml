@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--**********WheelView start**********************-->
+    <declare-styleable name="WheelView">
+        <!--文字大小-->
+        <attr name="wv_textSize" format="dimension" />
+        <!--是否自适应文字大小以完全显示过长的文字-->
+        <attr name="wv_autoFitTextSize" format="boolean" />
+        <!--自适应文字大小时最小缩放字体大小-->
+        <attr name="wv_minTextSize" format="dimension" />
+        <!--文字对齐方式-->
+        <attr name="wv_textAlign" format="enum">
+            <enum name="left" value="0" />
+            <enum name="center" value="1" />
+            <enum name="right" value="2" />
+        </attr>
+        <!--文本距离padding的外边距-->
+        <attr name="wv_textPadding" format="dimension" />
+        <attr name="wv_textPaddingLeft" format="dimension" />
+        <attr name="wv_textPaddingRight" format="dimension" />
+        <attr name="android:gravity" />
+        <!--左右附加文本相关-->
+        <attr name="wv_leftText" format="string" />
+        <attr name="wv_rightText" format="string" />
+        <attr name="wv_leftTextSize" format="dimension" />
+        <attr name="wv_rightTextSize" format="dimension" />
+        <attr name="wv_leftTextMarginRight" format="dimension" />
+        <attr name="wv_rightTextMarginLeft" format="dimension" />
+        <attr name="wv_leftTextColor" format="color" />
+        <attr name="wv_rightTextColor" format="color" />
+        <attr name="wv_leftTextGravity" format="enum">
+            <enum name="center" value="0" />
+            <enum name="top" value="1" />
+            <enum name="bottom" value="2" />
+        </attr>
+        <attr name="wv_rightTextGravity" format="enum">
+            <enum name="center" value="0" />
+            <enum name="top" value="1" />
+            <enum name="bottom" value="2" />
+        </attr>
+        <!--左右附加文本相关-->
+
+        <!--未选中文字颜色-->
+        <attr name="wv_normalTextColor" format="color" />
+        <!--被选中的文字颜色-->
+        <attr name="wv_selectedTextColor" format="color" />
+        <!--行间距-->
+        <attr name="wv_lineSpacing" format="dimension" />
+
+        <!--可见item数-->
+        <attr name="wv_visibleItems" format="integer" />
+        <!--当前选中下标-->
+        <attr name="wv_selectedPosition" format="integer" />
+        <!--最大选中下标-->
+        <attr name="wv_maxSelectedPosition" format="integer" />
+        <!--最小选中下标-->
+        <attr name="wv_minSelectedPosition" format="integer" />
+        <!--是否循环滚动-->
+        <attr name="wv_cyclic" format="boolean" />
+
+        <!--是否显示分割线-->
+        <attr name="wv_showDivider" format="boolean" />
+        <!--分割线类型-->
+        <attr name="wv_dividerType" format="enum">
+            <enum name="fill" value="0" />
+            <enum name="wrap" value="1" />
+            <enum name="wrap_all" value="2" />
+        </attr>
+        <!--分割线颜色-->
+        <attr name="wv_dividerColor" format="color" />
+        <!--分割线高度-->
+        <attr name="wv_dividerHeight" format="dimension" />
+        <!--wrap类型下分割线内边距-->
+        <attr name="wv_dividerPadding" format="dimension" />
+
+
+        <!--是否是弯曲（3D）效果-->
+        <attr name="wv_curved" format="boolean" />
+        <!--弯曲（3D）效果左右圆弧偏移效果方向 可向指定方向偏移-->
+        <attr name="wv_curvedArcDirection" format="enum">
+            <enum name="left" value="0" />
+            <enum name="center" value="1" />
+            <enum name="right" value="2" />
+        </attr>
+        <!--弯曲（3D）效果左右圆弧偏移效果方向系数 偏移系数-->
+        <attr name="wv_curvedArcDirectionFactor" format="float" />
+        <!--选中后折射的偏移(弯曲（3D）效果和普通效果都适用) 与字体大小的比值，1为不偏移 越小偏移越明显-->
+        <attr name="wv_refractRatio" format="float" />
+
+        <!--是否绘制选中区域-->
+        <attr name="wv_isShowCurtain" format="boolean" />
+        <!--选中区域颜色-->
+        <attr name="wv_curtainColor" format="color" />
+        <!--选中区域/分割线上下偏移，通过移动分割线上下限制的位置来实现扩大/缩小显示区域-->
+        <attr name="wv_dividerOffsetY" format="dimension" />
+    </declare-styleable>
+
+    <declare-styleable name="WheelYearView">
+        <attr name="wv_startYear" format="integer" />
+        <attr name="wv_endYear" format="integer" />
+        <attr name="wv_selectedYear" format="integer" />
+        <attr name="wv_maxSelectedYear" format="integer" />
+        <attr name="wv_minSelectedYear" format="integer" />
+    </declare-styleable>
+    <declare-styleable name="WheelMonthView">
+        <attr name="wv_selectedMonth" format="integer" />
+        <attr name="wv_maxSelectedMonth" format="integer" />
+        <attr name="wv_minSelectedMonth" format="integer" />
+    </declare-styleable>
+    <declare-styleable name="WheelDayView">
+        <attr name="wv_year" format="integer" />
+        <attr name="wv_month" format="integer" />
+        <attr name="wv_selectedDay" format="integer" />
+        <attr name="wv_minSelectedDay" format="integer" />
+        <attr name="wv_maxSelectedDay" format="integer" />
+    </declare-styleable>
+    <declare-styleable name="WheelHourView">
+        <attr name="wv_is24Hour" format="boolean" />
+        <attr name="wv_selectedHour" format="integer" />
+        <attr name="wv_minSelectedHour" format="integer" />
+        <attr name="wv_maxSelectedHour" format="integer" />
+    </declare-styleable>
+    <declare-styleable name="WheelMinuteView">
+        <attr name="wv_selectedMinute" format="integer" />
+        <attr name="wv_minSelectedMinute" format="integer" />
+        <attr name="wv_maxSelectedMinute" format="integer" />
+    </declare-styleable>
+    <declare-styleable name="WheelSecondView">
+        <attr name="wv_selectedSecond" format="integer" />
+        <attr name="wv_minSelectedSecond" format="integer" />
+        <attr name="wv_maxSelectedSecond" format="integer" />
+    </declare-styleable>
+    <!--WheelView end**********************-->
+
+    <!--************ CardWidget  start***********-->
+    <declare-styleable name="CardWidget">
+        <attr name="card_radius" format="dimension" />
+        <attr name="card_borderColor" format="color" />
+        <attr name="card_borderWidth" format="dimension" />
+        <attr name="card_outerNormalColor" format="color|reference" />
+        <attr name="card_showBorderOnlyBeforeL" format="boolean" />
+        <attr name="card_shadowElevation" format="dimension" />
+        <attr name="card_shadowAlpha" format="float" />
+        <attr name="card_shadowColor" format="color|reference" />
+        <attr name="card_outlineInsetTop" format="dimension" />
+        <attr name="card_outlineInsetLeft" format="dimension" />
+        <attr name="card_outlineInsetRight" format="dimension" />
+        <attr name="card_outlineInsetBottom" format="dimension" />
+        <attr name="card_outlineExcludePadding" format="boolean" />
+    </declare-styleable>
+    <!--************ CardWidget  end***********-->
+    <!--**********Banner start**********************-->
+    <declare-styleable name="Banner">
+        <attr name="banner_loop_time" format="integer" />
+        <attr name="banner_auto_loop" format="boolean" />
+        <attr name="banner_infinite_loop" format="boolean" />
+        <!-- RoundLinesIndicator、RectangleIndicator -->
+        <attr name="banner_indicator_height" format="dimension" />
+        <attr name="banner_indicator_radius" format="dimension" />
+        <!--  以下为公用属性  -->
+        <attr name="banner_indicator_selected_width" format="dimension" />
+        <!-- CircleIndicator -->
+        <attr name="banner_indicator_normal_width" format="dimension" />
+        <attr name="banner_indicator_space" format="dimension" />
+        <attr name="banner_indicator_normal_color" format="reference|color" />
+        <attr name="banner_indicator_selected_color" format="reference|color" />
+        <attr name="banner_indicator_margin" format="dimension" />
+        <attr name="banner_indicator_marginLeft" format="dimension" />
+        <attr name="banner_indicator_marginTop" format="dimension" />
+        <attr name="banner_indicator_marginRight" format="dimension" />
+        <attr name="banner_indicator_marginBottom" format="dimension" />
+        <attr name="banner_indicator_gravity" format="enum">
+            <enum name="left" value="0" />
+            <enum name="center" value="1" />
+            <enum name="right" value="2" />
+        </attr>
+        <attr name="banner_orientation">
+            <enum name="horizontal" value="0" />
+            <enum name="vertical" value="1" />
+        </attr>
+        <attr name="banner_radius" format="dimension" />
+        <!-- 设置需要圆角的方向，不设置默认全部设置 -->
+        <attr name="banner_round_top_left" format="boolean" />
+        <attr name="banner_round_top_right" format="boolean" />
+        <attr name="banner_round_bottom_left" format="boolean" />
+        <attr name="banner_round_bottom_right" format="boolean" />
+    </declare-styleable>
+    <declare-styleable name="DrawableIndicator">
+        <attr name="normal_drawable" format="reference" />
+        <attr name="selected_drawable" format="reference" />
+    </declare-styleable>
+    <!--**********Banner end**********************-->
+
+    <declare-styleable name="AlignTextView">
+        <attr name="alignOnlyOneLine" format="boolean" />
+    </declare-styleable>
+
+    <!--************ LoadingView ***********-->
+    <declare-styleable name="LoadingView">
+        <attr name="loadingViewSize" format="dimension" />
+        <attr name="android:color" />
+    </declare-styleable>
+    <attr name="LoadingStyle" format="reference" />
+
+
+    <declare-styleable name="SwipeMenuLayout">
+        <attr name="swipeEnable" format="boolean"/>
+        <attr name="ios" format="boolean"/>
+        <attr name="leftSwipe" format="boolean"/>
+    </declare-styleable>
+
+    <declare-styleable name="ShimmerFrameLayout">
+        <attr name="shimmer_clip_to_children" format="boolean"/>
+        <attr name="shimmer_colored" format="boolean"/>
+        <attr name="shimmer_base_color" format="color"/>
+        <attr name="shimmer_highlight_color" format="color"/>
+        <attr name="shimmer_base_alpha" format="float"/>
+        <attr name="shimmer_highlight_alpha" format="float"/>
+        <attr name="shimmer_auto_start" format="boolean"/>
+        <attr name="shimmer_duration" format="integer"/>
+        <attr name="shimmer_repeat_count" format="integer"/>
+        <attr name="shimmer_repeat_delay" format="integer"/>
+        <attr name="shimmer_repeat_mode" format="enum">
+            <enum name="restart" value="1"/>
+            <enum name="reverse" value="2"/>
+        </attr>
+        <attr name="shimmer_start_delay" format="integer"/>
+        <attr name="shimmer_direction" format="enum">
+            <enum name="left_to_right" value="0"/>
+            <enum name="top_to_bottom" value="1"/>
+            <enum name="right_to_left" value="2"/>
+            <enum name="bottom_to_top" value="3"/>
+        </attr>
+        <attr name="shimmer_dropoff" format="float"/>
+        <attr name="shimmer_fixed_width" format="dimension"/>
+        <attr name="shimmer_fixed_height" format="dimension"/>
+        <attr name="shimmer_intensity" format="float"/>
+        <attr name="shimmer_width_ratio" format="float"/>
+        <attr name="shimmer_height_ratio" format="float"/>
+        <attr name="shimmer_shape" format="enum">
+            <enum name="linear" value="0"/>
+            <enum name="radial" value="1"/>
+        </attr>
+        <attr name="shimmer_tilt" format="float"/>
+    </declare-styleable>
+</resources>

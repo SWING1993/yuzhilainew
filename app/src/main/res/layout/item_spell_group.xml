@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/shape_solid_ffffffff_r4">
+
+    <ImageView
+        android:id="@+id/img_spell_group"
+        android:layout_width="@dimen/public_dimen11dp"
+        android:layout_height="@dimen/public_dimen11dp"
+        android:layout_marginLeft="@dimen/public_dimen11dp"
+        android:layout_marginTop="@dimen/public_dimen20dp"
+        android:scaleType="fitXY"
+        android:src="@drawable/icon_spell_group_time"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tv_spell_group_time"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/public_dimen4dp"
+        android:layout_marginTop="@dimen/public_dimen15dp"
+        android:textColor="#ff666666"
+        android:textSize="@dimen/public_dimen14dp"
+        app:layout_constraintLeft_toRightOf="@+id/img_spell_group"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="成团时间：2023-05-10 10:30:20" />
+
+    <TextView
+        android:id="@+id/tv_spell_group_status"
+        android:layout_width="@dimen/public_dimen56dp"
+        android:layout_height="@dimen/public_dimen18dp"
+        android:layout_marginTop="@dimen/public_dimen15dp"
+        android:layout_marginRight="@dimen/public_dimen9dp"
+        android:gravity="center"
+        android:textColor="#ffffffff"
+        android:textSize="@dimen/public_dimen12dp"
+
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:background="@drawable/shape_solid_fff66c5e_r3"
+        tools:text="拼团中" />
+
+    <ImageView
+        android:id="@+id/img_spell_group_icon"
+        android:layout_width="@dimen/public_dimen88dp"
+        android:layout_height="@dimen/public_dimen66dp"
+        android:layout_marginLeft="@dimen/public_dimen10dp"
+        android:layout_marginTop="@dimen/public_dimen14dp"
+        android:scaleType="fitXY"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tv_spell_group_time"
+        tools:background="@color/cardview_dark_background" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/public_dimen8dp"
+        android:layout_marginRight="@dimen/public_dimen11dp"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="@+id/img_spell_group_icon"
+        app:layout_constraintLeft_toRightOf="@+id/img_spell_group_icon"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/img_spell_group_icon">
+
+        <TextView
+            android:id="@+id/tv_spell_group_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+
+            android:layout_marginBottom="@dimen/public_dimen4dp"
+            android:ellipsize="end"
+            android:maxLines="1"
+
+            android:textColor="#ff333333"
+            android:textSize="@dimen/public_dimen16dp"
+            android:textStyle="bold"
+            tools:text="年中小促年中小促年中小促年中小促年中小促年中小促" />
+
+        <TextView
+            android:id="@+id/tv_spell_group_membercount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#ff333333"
+            android:textSize="@dimen/public_dimen14dp"
+            android:textStyle="bold"
+            android:visibility="gone"
+            tools:visibility="visible"
+            tools:text="还差1人即可成团  " />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/public_dimen3dp"
+            android:gravity="bottom"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/tv_spell_group_introduce"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="拼团价："
+                android:textColor="#F31414"
+                android:textSize="@dimen/public_dimen12dp" />
+
+            <TextView
+                android:id="@+id/tv_spell_group_price"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="#F31414"
+                android:textSize="@dimen/public_dimen15dp"
+                android:textStyle="bold"
+                tools:text="￥1000" />
+
+            <TextView
+                android:id="@+id/tv_spell_group_show_status"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_weight="1"
+                android:gravity="right"
+                android:textColor="#ff333333"
+                android:textSize="@dimen/public_dimen12dp"
+                android:textStyle="bold"
+                tools:text="已退款" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/ll_spell_group"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/public_dimen10dp"
+        android:layout_marginTop="@dimen/public_dimen18dp"
+        android:layout_marginRight="@dimen/public_dimen12dp"
+        android:orientation="horizontal"
+        android:paddingBottom="@dimen/public_dimen15dp"
+        android:visibility="gone"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/img_spell_group_icon"
+        tools:visibility="visible">
+
+        <TextView
+            android:id="@+id/tv_spell_group_countdown"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#ffffac21"
+            android:textSize="@dimen/public_dimen12dp"
+            android:textStyle="bold"
+            tools:text="拼团倒计时：20时10分12秒" />
+
+        <Space
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1" />
+
+        <TextView
+            android:id="@+id/tv_spell_group_cancel"
+            android:layout_width="@dimen/public_dimen77dp"
+            android:layout_height="@dimen/public_dimen25dp"
+            android:background="@drawable/shape_stroke_ff979797_r13"
+            android:gravity="center"
+            android:text="取消拼团"
+            android:textColor="#ff666666"
+            android:textSize="@dimen/public_dimen14dp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tv_spell_group_share"
+            android:layout_width="@dimen/public_dimen77dp"
+            android:layout_height="@dimen/public_dimen25dp"
+            android:layout_marginLeft="@dimen/public_dimen8dp"
+            android:background="@drawable/shape_stroke_ff979797_r13"
+            android:gravity="center"
+            android:text="分享好友"
+            android:textColor="#ff666666"
+            android:textSize="@dimen/public_dimen14dp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <Space
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/public_dimen15dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/img_spell_group_icon" />
+</androidx.constraintlayout.widget.ConstraintLayout>

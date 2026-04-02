@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <View
+        android:id="@+id/bg_content"
+        android:layout_width="0dp"
+        android:layout_height="200dp"
+        android:background="@drawable/bg_white_5"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <View
+        android:id="@+id/bg_time"
+        android:layout_width="0dp"
+        android:layout_height="70dp"
+        android:layout_marginHorizontal="10dp"
+        android:layout_marginBottom="15dp"
+        android:background="#FFF4F3"
+        app:layout_constraintBottom_toBottomOf="@id/bg_content"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <TextView
+        android:id="@+id/tv_skill"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:lineSpacingExtra="3dp"
+        app:layout_constraintBottom_toBottomOf="@id/bg_time"
+        app:layout_constraintEnd_toStartOf="@id/tv_manage"
+        app:layout_constraintStart_toStartOf="@id/bg_time"
+        app:layout_constraintTop_toTopOf="@id/bg_time" />
+
+    <TextView
+        android:id="@+id/tv_manage"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:lineSpacingExtra="3dp"
+        app:layout_constraintBottom_toBottomOf="@id/bg_time"
+        app:layout_constraintEnd_toStartOf="@id/tv_market"
+        app:layout_constraintStart_toEndOf="@id/tv_skill"
+        app:layout_constraintTop_toTopOf="@id/bg_time" />
+
+    <TextView
+        android:id="@+id/tv_market"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:lineSpacingExtra="3dp"
+        app:layout_constraintBottom_toBottomOf="@id/bg_time"
+        app:layout_constraintEnd_toStartOf="@id/tv_data"
+        app:layout_constraintStart_toEndOf="@id/tv_manage"
+        app:layout_constraintTop_toTopOf="@id/bg_time" />
+
+    <TextView
+        android:id="@+id/tv_data"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:lineSpacingExtra="3dp"
+        app:layout_constraintBottom_toBottomOf="@id/bg_time"
+        app:layout_constraintEnd_toStartOf="@id/tv_free"
+        app:layout_constraintStart_toEndOf="@id/tv_market"
+        app:layout_constraintTop_toTopOf="@id/bg_time" />
+
+    <TextView
+        android:id="@+id/tv_free"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:lineSpacingExtra="3dp"
+        app:layout_constraintBottom_toBottomOf="@id/bg_time"
+        app:layout_constraintEnd_toEndOf="@id/bg_time"
+        app:layout_constraintStart_toEndOf="@id/tv_data"
+        app:layout_constraintTop_toTopOf="@id/bg_time" />
+
+    <TextView
+        android:id="@+id/tv_title_learn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="18dp"
+        android:text="累计学习时长(小时）"
+        android:textColor="@color/mine_shaft"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toEndOf="@id/bg_content"
+        app:layout_constraintStart_toStartOf="@id/bg_content"
+        app:layout_constraintTop_toTopOf="@id/bg_content" />
+
+    <TextView
+        android:id="@+id/tv_total"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="0"
+        android:textColor="#F66C5E"
+        android:textSize="40sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@id/bg_time"
+        app:layout_constraintEnd_toEndOf="@id/bg_content"
+        app:layout_constraintStart_toStartOf="@id/bg_content"
+        app:layout_constraintTop_toBottomOf="@id/tv_title_learn" />
+
+    <ImageView
+        android:id="@+id/iv_group"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        android:adjustViewBounds="true"
+        android:contentDescription="@null"
+        android:src="@drawable/ic_learn_group"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/bg_content" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

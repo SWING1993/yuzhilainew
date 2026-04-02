@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/cl_teach"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/public_dimen10dp"
+    android:background="@drawable/bg_white_3"
+    android:padding="@dimen/public_dimen10dp">
+
+    <TextView
+        android:id="@+id/tv_teach_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="#ff333333"
+        android:textSize="@dimen/public_dimen17dp"
+        android:textStyle="bold"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="这里是视频名称" />
+
+    <TextView
+        android:id="@+id/tv_teach_content"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/public_dimen6dp"
+        android:textColor="#ff333333"
+        android:textSize="@dimen/public_dimen14dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tv_teach_title"
+        tools:text="详细描述下面视频的一些规则之类，例如：预习下面
+视频，更好的进行本次策略班的学习之类。
+本次视频需要输入密码，（可向你们的服务老师询问）
+有效期为7天" />
+
+    <ImageView
+        android:id="@+id/iv_teach_video"
+        android:layout_width="@dimen/public_dimen160dp"
+        android:layout_height="@dimen/public_dimen90dp"
+        android:layout_marginTop="@dimen/public_dimen10dp"
+        android:adjustViewBounds="true"
+        android:scaleType="centerCrop"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tv_teach_content"
+        tools:background="@color/cyan_50" />
+
+    <ImageView
+        android:id="@+id/iv_teach_video1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+
+
+        android:src="@drawable/selector_short_video_play"
+        app:layout_constraintLeft_toLeftOf="@+id/iv_teach_video"
+        app:layout_constraintRight_toRightOf="@+id/iv_teach_video"
+        app:layout_constraintBottom_toBottomOf="@+id/iv_teach_video"
+        app:layout_constraintTop_toTopOf="@+id/iv_teach_video"
+ />
+    <TextView
+        android:id="@+id/tv_time"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/public_dimen6dp"
+        android:textColor="#ff999999"
+        android:textSize="@dimen/public_dimen13dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/iv_teach_video"
+        tools:text="2024.05.12 12:34" />
+</androidx.constraintlayout.widget.ConstraintLayout>

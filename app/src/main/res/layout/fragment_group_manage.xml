@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.common.view.CardConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="12dp"
+        android:layout_marginTop="8dp"
+        android:background="@color/white"
+        app:card_radius="8dp"
+        app:card_shadowAlpha="0.3"
+        app:card_shadowColor="#66909090"
+        app:card_shadowElevation="5dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="15dp"
+            android:layout_marginTop="20dp"
+            android:text="小组头像"
+            android:textColor="@color/mine_shaft"
+            android:textSize="14sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageView
+            android:id="@+id/group_avatar"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:layout_marginTop="10dp"
+            android:layout_marginEnd="15dp"
+            android:background="@color/white"
+            android:contentDescription="@null"
+            android:scaleType="centerCrop"
+            android:elevation="5dp"
+            android:src="@mipmap/icon_yuzhilai_normal"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/iv_refresh"
+            android:layout_width="44dp"
+            android:layout_height="18dp"
+            android:background="@drawable/bg_99000000_radius_0_8_0_8"
+            android:elevation="5dp"
+            android:gravity="center"
+            android:textSize="10sp"
+            android:text="更换头像"
+            android:textColor="@color/white"
+            app:layout_constraintBottom_toBottomOf="@id/group_avatar"
+            app:layout_constraintStart_toStartOf="@id/group_avatar" />
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="1px"
+            android:layout_marginStart="15dp"
+            android:layout_marginTop="10dp"
+            android:background="@color/colorECECEC"
+            app:layout_constraintEnd_toEndOf="@id/group_avatar"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/group_avatar" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="15dp"
+            android:layout_marginTop="26dp"
+            android:text="小组名称"
+            android:textColor="@color/mine_shaft"
+            android:textSize="14sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/group_avatar" />
+
+        <EditText
+            android:id="@+id/et"
+            android:layout_width="wrap_content"
+            android:layout_height="28dp"
+            android:layout_marginTop="21dp"
+            android:background="@null"
+            android:ellipsize="end"
+            android:paddingHorizontal="10dp"
+            android:gravity="center_vertical"
+            android:inputType="text"
+            android:maxLength="15"
+            android:imeOptions="actionDone"
+            android:textColor="@color/mine_shaft"
+            android:textColorHint="@color/color909090"
+            android:textSize="14sp"
+            app:layout_constraintEnd_toEndOf="@id/group_avatar"
+            app:layout_constraintTop_toBottomOf="@id/group_avatar" />
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="1px"
+            android:layout_marginStart="15dp"
+            android:layout_marginTop="60dp"
+            android:background="@color/colorECECEC"
+            app:layout_constraintEnd_toEndOf="@id/group_avatar"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/group_avatar" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="15dp"
+            android:layout_marginTop="77dp"
+            android:text="小组成员"
+            android:textColor="@color/mine_shaft"
+            android:textSize="14sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/group_avatar" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rv"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="8dp"
+            android:layout_marginTop="97dp"
+            android:layout_marginBottom="20dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/group_avatar" />
+
+    </com.common.view.CardConstraintLayout>
+
+</FrameLayout>

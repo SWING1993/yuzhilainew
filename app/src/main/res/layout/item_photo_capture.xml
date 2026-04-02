@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.sharker.view.SquareFrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:foreground="?selectableItemBackground">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:drawablePadding="4dp"
+        android:drawableTop="@mipmap/ic_photo_camera_white_24dp"
+        android:gravity="center"
+        android:text="拍照"
+        android:textColor="@color/white"
+        android:textSize="14sp"/>
+
+</com.sharker.view.SquareFrameLayout>

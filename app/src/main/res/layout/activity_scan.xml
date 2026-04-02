@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+
+  android:background="@color/ali_feedback_black"  >
+
+
+    <LinearLayout
+        android:id="@+id/fl_scan_top"
+        android:layout_width="match_parent"
+        android:orientation="vertical"
+        android:layout_height="wrap_content"/>
+    <FrameLayout
+
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <FrameLayout
+            android:id="@+id/rim"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+
+<!--        <com.sharker.view.ScanBoxView-->
+<!--            android:id="@+id/scan_view"-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="match_parent"-->
+<!--            app:cornerColor="@color/main_color"-->
+<!--            app:isShowDefaultScanLineDrawable="true"-->
+<!--            app:isShowTipTextAsSingleLine="true"-->
+<!--            app:scanLineColor="@color/main_color"-->
+<!--            app:borderSize="1px"-->
+<!--            app:tipTextMargin="15dp"-->
+<!--            app:isShowTipBackground="true"-->
+<!--            app:borderColor="#DDDDDD"-->
+<!--            app:isOnlyDecodeScanBoxArea="true"-->
+<!--            app:isShowLocationPoint="true"-->
+<!--            app:qrCodeTipText="@string/scan_tip"-->
+<!--            app:verticalBias="0.4" />-->
+
+        <ImageView
+            android:id="@+id/flush_btn"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_gravity="center"
+            android:layout_marginTop="80dp"
+            android:contentDescription="@null"
+            android:gravity="center"
+            android:padding="10dp"
+            android:src="@mipmap/flashlight_off" />
+
+    </FrameLayout>
+
+    <ImageView
+        android:id="@+id/ib_back"
+        android:layout_width="30dp"
+        android:src="@mipmap/ic_back_white"
+        android:layout_marginTop="40dp"
+        android:layout_marginStart="15dp"
+        android:layout_height="30dp"
+        android:scaleType="centerInside"
+        android:contentDescription="@null" />
+
+    <TextView
+        android:id="@+id/tv_album"
+        android:layout_width="wrap_content"
+        android:layout_marginTop="40dp"
+        android:layout_marginEnd="15dp"
+        android:layout_gravity="end"
+        android:text="相册"
+        android:gravity="center_vertical"
+        android:textColor="@color/main_color"
+        android:textSize="14sp"
+        android:layout_height="30dp"
+        android:contentDescription="@null" />
+
+</FrameLayout>

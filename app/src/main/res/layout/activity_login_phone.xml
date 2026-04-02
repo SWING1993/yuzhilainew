@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:id="@+id/ib_navigation"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:layout_marginStart="14dp"
+        android:layout_marginTop="35dp"
+        android:contentDescription="@null"
+        android:scaleType="center"
+        android:src="@mipmap/ic_back_grey"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tv_tip"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="33dp"
+        android:layout_marginTop="30dp"
+        android:text="@string/phone_number"
+        android:textColor="@color/mine_shaft"
+        android:textSize="29sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/ib_navigation" />
+
+    <TextView
+        android:id="@+id/tv_86"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="45dp"
+        android:drawablePadding="17dp"
+        android:gravity="center"
+        android:text="@string/_86"
+        android:textColor="#ff654f"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        app:drawableEndCompat="@drawable/bg_phone_divider"
+        app:layout_constraintStart_toStartOf="@id/tv_tip"
+        app:layout_constraintTop_toBottomOf="@id/tv_tip" />
+
+    <EditText
+        android:id="@+id/et"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="33dp"
+        android:background="@null"
+        android:hint="@string/please_input_phone"
+        android:importantForAutofill="no"
+        android:inputType="phone"
+        android:maxLength="11"
+        android:maxLines="1"
+        android:textColor="@color/mine_shaft"
+        android:textColorHint="#909090"
+        android:textSize="15sp"
+        app:layout_constraintBottom_toBottomOf="@id/tv_86"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/tv_86"
+        app:layout_constraintTop_toTopOf="@id/tv_86">
+
+        <requestFocus />
+    </EditText>
+
+    <View
+        android:id="@+id/divider"
+        android:layout_width="0dp"
+        android:layout_height="1dp"
+        android:layout_marginTop="13dp"
+        android:background="#ececec"
+        app:layout_constraintEnd_toEndOf="@id/et"
+        app:layout_constraintStart_toStartOf="@id/tv_tip"
+        app:layout_constraintTop_toBottomOf="@id/tv_86" />
+
+    <TextView
+        android:id="@+id/tv_yzm"
+        android:layout_width="0dp"
+        android:layout_height="40dp"
+        android:layout_marginTop="48dp"
+        android:background="@drawable/selector_enable_ff654f_99ff654f_20"
+        android:enabled="false"
+        android:gravity="center"
+        android:text="@string/get_yzm"
+        android:textColor="@color/white"
+        android:textSize="15sp"
+        app:layout_constraintEnd_toEndOf="@id/et"
+        app:layout_constraintStart_toStartOf="@id/tv_tip"
+        app:layout_constraintTop_toBottomOf="@id/divider" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

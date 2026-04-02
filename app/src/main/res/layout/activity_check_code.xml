@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".ui.account.CheckCodeActivity">
+
+    <Space
+        android:layout_width="0dp"
+        android:layout_height="34dp" />
+
+    <ImageButton
+        android:id="@+id/ib_navigation"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:layout_marginStart="14dp"
+        android:background="?android:attr/selectableItemBackgroundBorderless"
+        android:contentDescription="@null"
+        android:src="@mipmap/ic_back_grey" />
+
+    <Space
+        android:layout_width="0dp"
+        android:layout_height="54dp" />
+
+    <TextView
+        android:id="@+id/tv_number"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:textColor="@color/mine_shaft"
+        android:textSize="14sp" />
+
+    <Space
+        android:layout_width="0dp"
+        android:layout_height="57dp" />
+
+    <com.sharker.view.PasswordEdit
+        android:id="@+id/psw_et"
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginStart="68dp"
+        android:layout_marginEnd="68dp" />
+
+    <Space
+        android:layout_width="0dp"
+        android:layout_height="78dp" />
+
+    <TextView
+        android:id="@+id/tv_time"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="12sp"
+        android:layout_gravity="center_horizontal"
+        android:visibility="gone" />
+
+</LinearLayout>
